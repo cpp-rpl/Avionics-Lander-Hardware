@@ -7734,6 +7734,17 @@
 		)
 		(uuid "f631407c-7d5c-4182-aa91-869d8880d3dc")
 	)
+	(text "3V USB Power Multiplexer"
+		(exclude_from_sim no)
+		(at 365.76 35.56 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "011dbddf-2a95-4419-92bf-e4211fe45635")
+	)
 	(text "Logic 3.3V -> 5V shifter"
 		(exclude_from_sim no)
 		(at 460.502 403.86 0)
@@ -7743,6 +7754,17 @@
 			)
 		)
 		(uuid "0ffd77a3-6b9d-4e29-8b87-cf78b5a48160")
+	)
+	(text "Switching Circuit\n"
+		(exclude_from_sim no)
+		(at 133.096 181.61 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "121b69f7-1520-452c-9c4c-ea13f36b1b10")
 	)
 	(text "0011010"
 		(exclude_from_sim no)
@@ -7764,6 +7786,50 @@
 		)
 		(uuid "47188a91-b7f5-4f05-8469-8941beab93b3")
 	)
+	(text "Stepper Driver"
+		(exclude_from_sim no)
+		(at 431.292 392.684 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "6529e173-26bc-4df5-a935-7a1a49dfe6cb")
+	)
+	(text "2x Buck Conveters"
+		(exclude_from_sim no)
+		(at 147.828 37.846 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "95593e26-0a78-462f-8591-4555f050e7c9")
+	)
+	(text "Surge Protection\n"
+		(exclude_from_sim no)
+		(at 115.57 338.074 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "b5d078d4-186c-49f9-8b33-cefb37354e2e")
+	)
+	(text "LDO\n"
+		(exclude_from_sim no)
+		(at 328.168 106.934 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "c1e4ab6c-4410-410d-9320-2d0a42864bc1")
+	)
 	(text "1000100"
 		(exclude_from_sim no)
 		(at 262.636 550.926 0)
@@ -7773,6 +7839,17 @@
 			)
 		)
 		(uuid "c97c6db3-5790-453c-951b-c75d87637c42")
+	)
+	(text "Temperature and Power Monitors"
+		(exclude_from_sim no)
+		(at 281.94 393.192 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "d3801348-f7b2-4d25-969b-c19dd00f7aa8")
 	)
 	(text "0011000\n"
 		(exclude_from_sim no)
@@ -7793,6 +7870,17 @@
 			)
 		)
 		(uuid "e34a077f-0fca-48ed-8e61-e1a82974f0db")
+	)
+	(text "Linear Actuators"
+		(exclude_from_sim no)
+		(at 362.204 190.5 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.635)
+			)
+		)
+		(uuid "e7c37963-4d01-4b71-b243-7c58edeea23e")
 	)
 	(text "1000001"
 		(exclude_from_sim no)
@@ -8021,6 +8109,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "274a8064-12d3-4f6e-be65-48ee36dc3f2b")
+	)
+	(junction
+		(at 260.35 276.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27bb4cc1-b1dd-4460-973a-1ed3cf045c1e")
 	)
 	(junction
 		(at 397.51 331.47)
@@ -9553,6 +9647,16 @@
 			(type default)
 		)
 		(uuid "100d6d82-99c7-4b99-ab38-0069a65b6fa6")
+	)
+	(wire
+		(pts
+			(xy 260.35 274.32) (xy 260.35 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "107bd053-70ad-4d80-aa97-d77f1fb75cdd")
 	)
 	(wire
 		(pts
@@ -12696,16 +12800,6 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 274.32) (xy 260.35 276.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87b2c1a9-197d-4493-bd55-841755155b7a")
-	)
-	(wire
-		(pts
 			(xy 53.34 68.58) (xy 53.34 67.31)
 		)
 		(stroke
@@ -13126,7 +13220,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 276.86) (xy 307.34 276.86)
+			(xy 259.08 276.86) (xy 260.35 276.86)
 		)
 		(stroke
 			(width 0)
@@ -15393,6 +15487,16 @@
 			(type default)
 		)
 		(uuid "e6a43429-21ed-46e6-a3b3-7ec51ce543ab")
+	)
+	(wire
+		(pts
+			(xy 260.35 276.86) (xy 307.34 276.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7242127-2455-4cc3-8117-44a79716b2d0")
 	)
 	(wire
 		(pts
@@ -32956,19 +33060,6 @@
 		)
 		(uuid "0451746f-93c6-426c-8f36-c918ba048607")
 	)
-	(label "3V USB Power Multiplexer"
-		(at 313.69 40.64 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "0471dd29-8cb9-45ae-8e15-10877f163573")
-	)
 	(label "DIR+_5V"
 		(at 411.48 427.99 180)
 		(effects
@@ -33024,19 +33115,6 @@
 		)
 		(uuid "2a801b19-ad1e-4953-acbc-138620d8d7f2")
 	)
-	(label "Temperature and Power Sensors"
-		(at 234.95 393.7 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "2dd23ad8-3ddf-4177-ad22-7d8e05df4a90")
-	)
 	(label "L1_GH2"
 		(at 422.91 220.98 0)
 		(effects
@@ -33080,32 +33158,6 @@
 			(justify left bottom)
 		)
 		(uuid "43e12cc9-9459-4b06-a318-3288ef07007b")
-	)
-	(label "LDO"
-		(at 318.77 110.49 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "45777ffc-7ace-44f2-82d2-dbc11cd83838")
-	)
-	(label "Switching Circuit"
-		(at 115.57 184.15 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "49d06b34-7204-405c-94d6-df7d9bf9f6f4")
 	)
 	(label "L2_SH1"
 		(at 349.25 311.15 0)
@@ -33195,19 +33247,6 @@
 		)
 		(uuid "766b1d1b-3a79-4cbc-ae35-9eee1d4bb8b3")
 	)
-	(label "2x Buck Converters"
-		(at 123.19 39.37 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "829ed8c6-0bab-427c-ba5b-98bd16d12364")
-	)
 	(label "L2_GL1"
 		(at 349.25 316.23 0)
 		(effects
@@ -33240,19 +33279,6 @@
 			(justify left bottom)
 		)
 		(uuid "8d2c9c9e-494a-4a8d-860f-b776410e3c96")
-	)
-	(label "Diode OR-ing Pair (was here R.I.P.)"
-		(at -116.84 184.15 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "8ffe6332-9860-4037-928f-777290d846df")
 	)
 	(label "PUL+_5V"
 		(at 386.08 410.21 0)
@@ -33331,19 +33357,6 @@
 		)
 		(uuid "a4628449-22f2-47b1-8815-d37e6254526b")
 	)
-	(label "Stepper Driver"
-		(at 354.33 397.51 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "b32d8242-d747-4b34-a7b9-7f1013927d04")
-	)
 	(label "ENA+_5V"
 		(at 463.55 422.91 0)
 		(effects
@@ -33387,19 +33400,6 @@
 			(justify left bottom)
 		)
 		(uuid "d01bc4ee-2984-40d4-a380-4e3f23c72595")
-	)
-	(label "Linear Actuators"
-		(at 342.9 195.58 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3d1046b-8d3c-4ee6-83d4-eb3b87d2e466")
 	)
 	(label "L2_SP"
 		(at 421.64 334.01 0)
@@ -33455,19 +33455,6 @@
 			(justify left bottom)
 		)
 		(uuid "f8a038fb-7713-4843-85db-64eb5ae6f9f3")
-	)
-	(label "Surge Protectors"
-		(at 80.01 341.63 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
-				(bold yes)
-				(color 42 68 255 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "fc4b4556-02c9-4225-b6ac-867f761f70df")
 	)
 	(label "L1_SP"
 		(at 349.25 251.46 0)
