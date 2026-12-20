@@ -6796,7 +6796,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LIS3MDLTR:XDCR_LIS3MDLTR"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:LIS3MDLTR"
 			(at 217.17 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -7503,7 +7503,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LIS3MDLTR:XDCR_LIS3MDLTR"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:LIS3MDLTR"
 			(at 118.11 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -9134,7 +9134,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LSM6DSOXTR:PQFN50P250X300X86-14N"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:LSM6"
 			(at 185.42 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -11262,7 +11262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LIS3MDLTR:XDCR_LIS3MDLTR"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:LIS3MDLTR"
 			(at 161.29 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12416,7 +12416,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LSM6DSOXTR:PQFN50P250X300X86-14N"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:LSM6"
 			(at 262.89 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13434,7 +13434,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LSM6DSOXTR:PQFN50P250X300X86-14N"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:LSM6"
 			(at 129.54 50.8 0)
 			(hide yes)
 			(show_name no)
