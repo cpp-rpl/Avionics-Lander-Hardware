@@ -8377,6 +8377,12 @@
 		(uuid "1b7f76cb-4506-4498-9b90-9fcec1824666")
 	)
 	(junction
+		(at 165.1 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bdcaa79-377a-4258-b737-880f8419d234")
+	)
+	(junction
 		(at 222.25 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8485,12 +8491,6 @@
 		(uuid "67ece2c2-dad2-41f0-bf32-f47004f6aa69")
 	)
 	(junction
-		(at 184.15 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "67ff6c57-5a26-434b-8bf4-efffb458dd7f")
-	)
-	(junction
 		(at 217.17 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8507,6 +8507,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d16cc6b-ae69-484c-b21a-6f8ee7a0537a")
+	)
+	(junction
+		(at 165.1 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e9baac9-8711-4156-b104-df1c899b346d")
 	)
 	(junction
 		(at 289.56 121.92)
@@ -8549,6 +8555,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ecad17d-b40f-4fdd-b092-0afaee9669ba")
+	)
+	(junction
+		(at 184.15 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a37ab69-c930-448f-8d50-feafb36ea2cc")
 	)
 	(junction
 		(at 383.54 147.32)
@@ -9026,6 +9038,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 66.04) (xy 189.23 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066aaa19-68cd-42df-aa3d-0b3ca5072030")
+	)
+	(wire
+		(pts
 			(xy 289.56 107.95) (xy 289.56 110.49)
 		)
 		(stroke
@@ -9396,6 +9418,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 66.04) (xy 184.15 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ec3bba-f2bc-4983-babc-7a808539cd57")
+	)
+	(wire
+		(pts
 			(xy 106.68 207.01) (xy 105.41 207.01)
 		)
 		(stroke
@@ -9736,6 +9768,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 39.37) (xy 179.07 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d348c38-6665-4373-8769-da3df86ce090")
+	)
+	(wire
+		(pts
 			(xy 139.7 31.75) (xy 139.7 24.13)
 		)
 		(stroke
@@ -9936,6 +9978,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 31.75) (xy 179.07 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dbe8332-cb7e-4aba-98cd-af7d5f2fd5bb")
+	)
+	(wire
+		(pts
 			(xy 165.1 39.37) (xy 165.1 43.18)
 		)
 		(stroke
@@ -10113,16 +10165,6 @@
 			(type default)
 		)
 		(uuid "5d464368-279b-4738-a803-9d1eed82dadb")
-	)
-	(wire
-		(pts
-			(xy 184.15 66.04) (xy 189.23 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d656517-4936-49b7-9e4b-d6d2fe888d81")
 	)
 	(wire
 		(pts
@@ -10526,16 +10568,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 66.04) (xy 184.15 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77a07f87-2c33-4141-a89a-1fc7af089aeb")
-	)
-	(wire
-		(pts
 			(xy 106.68 196.85) (xy 106.68 198.12)
 		)
 		(stroke
@@ -10563,16 +10595,6 @@
 			(type default)
 		)
 		(uuid "80165e09-e6dc-4e33-8c02-4db29bcc9b2b")
-	)
-	(wire
-		(pts
-			(xy 184.15 66.04) (xy 184.15 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "808e4690-ce19-48df-87d9-220b0bf2fdf8")
 	)
 	(wire
 		(pts
@@ -11016,6 +11038,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 43.18) (xy 165.1 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a67aff19-0255-448d-9003-0e3377fd9557")
+	)
+	(wire
+		(pts
 			(xy 368.3 217.17) (xy 372.11 217.17)
 		)
 		(stroke
@@ -11136,7 +11168,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 66.04) (xy 175.26 66.04)
+			(xy 166.37 66.04) (xy 184.15 66.04)
 		)
 		(stroke
 			(width 0)
@@ -11713,6 +11745,16 @@
 			(type default)
 		)
 		(uuid "e9975ce5-a79e-4b1a-9b5e-22538dd3a019")
+	)
+	(wire
+		(pts
+			(xy 179.07 24.13) (xy 165.1 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecc8165e-822d-40dd-a6a3-a7e9aa0f1edc")
 	)
 	(wire
 		(pts
@@ -16669,85 +16711,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 179.07 66.04 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e2f520a-44b7-454d-95b4-46011554d5a2")
-		(property "Reference" "R81"
-			(at 182.626 64.008 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 182.372 67.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
-			(at 179.324 65.024 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 179.07 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a8a6f72e-8fef-4c49-b978-665237923e84")
-		)
-		(pin "2"
-			(uuid "2d41a6d6-2cd6-44a8-a58e-abe513447620")
-		)
-		(instances
-			(project "FlightComputerBoardV1"
-				(path "/7795ce7a-d456-4fa5-b86a-75a229c2d679/14d956f7-716b-42d5-9fa4-04d96cf00fea"
-					(reference "R81")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
 		(at 50.8 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -20757,7 +20720,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "FlightComputerBoardV1_Footprints:CAP_475MLHT_TAY"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 39.0652 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24704,6 +24667,88 @@
 			(project "FlightComputerBoardV1"
 				(path "/7795ce7a-d456-4fa5-b86a-75a229c2d679/14d956f7-716b-42d5-9fa4-04d96cf00fea"
 					(reference "C76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 179.07 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff62e13d-c18a-429b-9bdf-2c3054d5b689")
+		(property "Reference" "C120"
+			(at 182.88 34.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 182.88 36.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
+			(at 180.0352 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 179.07 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "963d56db-8dd4-4ad9-a891-4ef5e345cdd0")
+		)
+		(pin "1"
+			(uuid "f02cee5a-9745-4338-b669-3c4b5c62c98b")
+		)
+		(instances
+			(project "FlightComputerBoardV1"
+				(path "/7795ce7a-d456-4fa5-b86a-75a229c2d679/14d956f7-716b-42d5-9fa4-04d96cf00fea"
+					(reference "C120")
 					(unit 1)
 				)
 			)

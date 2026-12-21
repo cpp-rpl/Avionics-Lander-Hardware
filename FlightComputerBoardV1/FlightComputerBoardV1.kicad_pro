@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,13 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2,
+        0.5,
+        0.75,
+        1.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +242,20 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.25
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -797,7 +822,7 @@
         "uuid": "7795ce7a-d456-4fa5-b86a-75a229c2d679"
       }
     ],
-    "used_designators": "#PWR1-108,#PWR114,#PWR116,#PWR125-231,D1-10,RN1,Y1,C1-54,C76-119,DM1,SW1-2,U1-18,U21-26,U28-36,#FLG1-6,R1-80,R83-135,L1-2,X1,J1-18,J21-23,M1-8,MOSFET1-4,P1,Q1-10,GP1,CR1-4,RAD1-2,RF1,TP17-25",
+    "used_designators": "#PWR1-108,#PWR114,#PWR116,#PWR125-231,D1-10,RN1,Y1,C1-54,C76-120,DM1,SW1-2,U1-18,U21-26,U28-36,#FLG1-6,R1-80,R83-135,L1-2,X1,J1-18,J21-23,M1-8,MOSFET1-4,P1,Q1-10,GP1,CR1-4,RAD1-2,RF1,TP17-25",
     "variants": []
   },
   "sheets": [

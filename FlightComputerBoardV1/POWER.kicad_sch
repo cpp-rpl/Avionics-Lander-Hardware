@@ -45111,7 +45111,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TSSOP14_4P50X5P10_ONS"
+		(property "Footprint" ""
 			(at 436.88 437.388 0)
 			(hide yes)
 			(show_name no)
