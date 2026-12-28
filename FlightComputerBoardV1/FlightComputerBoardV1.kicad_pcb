@@ -6,7 +6,7 @@
 		(thickness 1.6)
 		(legacy_teardrops no)
 	)
-	(paper "A4")
+	(paper "A2")
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -113,7 +113,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -154,7 +153,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "03d2643a-780c-45c1-97d6-0afee8f579d7")
-		(at 119.0791 -57.6745)
+		(at 331.5597 81.7295)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R55"
 			(at 0 0 0)
@@ -428,7 +427,7 @@
 			)
 			(polygon
 				(pts
-					(xy 118.787 -58.2206) (xy 119.3712 -58.2206) (xy 119.3712 -57.1284) (xy 118.787 -57.1284)
+					(xy 331.2676 81.1834) (xy 331.8518 81.1834) (xy 331.8518 82.2756) (xy 331.2676 82.2756)
 				)
 			)
 		)
@@ -437,7 +436,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "054ca4c2-f8c7-49ea-8bb1-0728bc615f81")
-		(at 119.0791 -63.3829)
+		(at 516.0015 73.0799)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R48"
 			(at 0 0 0)
@@ -711,7 +710,7 @@
 			)
 			(polygon
 				(pts
-					(xy 118.787 -63.929) (xy 119.3712 -63.929) (xy 119.3712 -62.8368) (xy 118.787 -62.8368)
+					(xy 515.7094 72.5338) (xy 516.2936 72.5338) (xy 516.2936 73.626) (xy 515.7094 73.626)
 				)
 			)
 		)
@@ -720,7 +719,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GRM31C_100u"
 		(layer "F.Cu")
 		(uuid "05ed44d4-1b5a-4f84-b07a-f148e1925395")
-		(at 119.775797 -51.669802)
+		(at 510.677202 177.785498)
 		(tags "C1206C104K5RACTU ")
 		(property "Reference" "C83"
 			(at 0 0 0)
@@ -1014,7 +1013,7 @@
 			)
 			(polygon
 				(pts
-					(xy 119.076598 -52.519) (xy 120.474996 -52.519) (xy 120.474996 -50.820604) (xy 119.076598 -50.820604)
+					(xy 509.978003 176.9363) (xy 511.376401 176.9363) (xy 511.376401 178.634696) (xy 509.978003 178.634696)
 				)
 			)
 		)
@@ -1023,7 +1022,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "06115307-51fd-4998-a733-3b4f04ecee7b")
-		(at 117.2825 -77.0112)
+		(at 319.83 171.0488)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C90"
 			(at 0 0 0)
@@ -1308,7 +1307,7 @@
 			)
 			(polygon
 				(pts
-					(xy 117.1682 -77.2398) (xy 117.3968 -77.2398) (xy 117.3968 -76.7826) (xy 117.1682 -76.7826)
+					(xy 319.7157 170.8202) (xy 319.9443 170.8202) (xy 319.9443 171.2774) (xy 319.7157 171.2774)
 				)
 			)
 		)
@@ -1317,7 +1316,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GRT188R_MUR_22"
 		(layer "F.Cu")
 		(uuid "0687746e-c0b4-43d5-abc7-3986deffaa55")
-		(at 133.1375 9.5465)
+		(at 93.4925 100.3115)
 		(tags "GRT188R61H225KE13D ")
 		(property "Reference" "C75"
 			(at 0 0 0)
@@ -1602,7 +1601,7 @@
 			)
 			(polygon
 				(pts
-					(xy 132.8454 9.102) (xy 133.4296 9.102) (xy 133.4296 9.991) (xy 132.8454 9.991)
+					(xy 93.2004 99.867) (xy 93.7846 99.867) (xy 93.7846 100.756) (xy 93.2004 100.756)
 				)
 			)
 		)
@@ -1611,7 +1610,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:LIS3MDLTR"
 		(layer "F.Cu")
 		(uuid "078a064c-eb08-4c8d-af38-fcfee6d00a6b")
-		(at 180.3 -64.14)
+		(at 401.6612 263.8212)
 		(property "Reference" "U13"
 			(at 0.04657 -1.73221 0)
 			(layer "F.SilkS")
@@ -2130,7 +2129,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "07c55763-cc58-4483-a0f0-ce1f31cf6fb0")
-		(at 93.025 -29.945)
+		(at 53.38 60.82)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R88"
@@ -2317,7 +2316,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "07fcb128-043f-451a-8abb-3ebd11377e4c")
-		(at 104.572603 -76.9598)
+		(at 206.730103 82.6802)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M6"
 			(at 0 0 0)
@@ -2959,7 +2958,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "0879695b-b909-45ee-977a-d35e7dd12a73")
-		(at 110.7867 -53.3377)
+		(at 212.9442 106.3023)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C110"
 			(at 0 0 0)
@@ -3244,7 +3243,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.4946 -53.7314) (xy 111.0788 -53.7314) (xy 111.0788 -52.944) (xy 110.4946 -52.944)
+					(xy 212.6521 105.9086) (xy 213.2363 105.9086) (xy 213.2363 106.696) (xy 212.6521 106.696)
 				)
 			)
 		)
@@ -3253,7 +3252,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
 		(layer "F.Cu")
 		(uuid "0a3c8163-4dfb-411c-b91b-0774464fc5d5")
-		(at 161.8258 -88.3982)
+		(at 263.9833 71.2418)
 		(tags "CL10A106MA8NRNC ")
 		(property "Reference" "C48"
 			(at 0 0 0)
@@ -3558,7 +3557,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.3766 -88.7474) (xy 162.275 -88.7474) (xy 162.275 -88.049) (xy 161.3766 -88.049)
+					(xy 263.5341 70.8926) (xy 264.4325 70.8926) (xy 264.4325 71.591) (xy 263.5341 71.591)
 				)
 			)
 		)
@@ -3567,7 +3566,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "0bce30c9-b260-48eb-bc5b-d52479e15e13")
-		(at 104.572603 -70.1994)
+		(at 206.730103 89.4406)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M7"
 			(at 0 0 0)
@@ -4209,7 +4208,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:LSM6"
 		(layer "F.Cu")
 		(uuid "0c899315-32c5-41b9-b6d6-7c25115f4b5e")
-		(at 175.72 -67.165)
+		(at 316.9528 262.077)
 		(property "Reference" "U9"
 			(at 0.49 -2.308 0)
 			(layer "F.SilkS")
@@ -4745,7 +4744,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "0c964625-11d4-4616-acb3-4e932d792873")
-		(at 189.0655 -78.2103)
+		(at 229.2748 191.0033)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R42"
 			(at 0 0 0)
@@ -5019,7 +5018,7 @@
 			)
 			(polygon
 				(pts
-					(xy 188.7734 -78.7564) (xy 189.3576 -78.7564) (xy 189.3576 -77.6642) (xy 188.7734 -77.6642)
+					(xy 228.9827 190.4572) (xy 229.5669 190.4572) (xy 229.5669 191.5494) (xy 228.9827 191.5494)
 				)
 			)
 		)
@@ -5028,7 +5027,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "0d048270-ca9d-48fd-8772-0f33f15af1f0")
-		(at 110.4565 -72.5728)
+		(at 502.3789 122.4346)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C38"
 			(at 0 0 0)
@@ -5313,7 +5312,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.3422 -72.8014) (xy 110.5708 -72.8014) (xy 110.5708 -72.3442) (xy 110.3422 -72.3442)
+					(xy 502.2646 122.206) (xy 502.4932 122.206) (xy 502.4932 122.6632) (xy 502.2646 122.6632)
 				)
 			)
 		)
@@ -5322,7 +5321,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "0d638269-dd71-4e5a-8cc1-4bb9e8e48994")
-		(at 197.6799 -109.1901)
+		(at 237.8892 160.0235)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R25"
 			(at 0 0 0)
@@ -5627,7 +5626,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.2354 -109.8124) (xy 198.1244 -109.8124) (xy 198.1244 -108.5678) (xy 197.2354 -108.5678)
+					(xy 237.4447 159.4012) (xy 238.3337 159.4012) (xy 238.3337 160.6458) (xy 237.4447 160.6458)
 				)
 			)
 		)
@@ -5636,7 +5635,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR_pF"
 		(layer "F.Cu")
 		(uuid "0d655f9f-d224-4a1f-b10f-85d686c6abb3")
-		(at 124.0811 -77.0874)
+		(at 516.0035 117.92)
 		(tags "GRM1555C1H151JA01D ")
 		(property "Reference" "C41"
 			(at 0 0 0)
@@ -5921,7 +5920,7 @@
 			)
 			(polygon
 				(pts
-					(xy 123.8906 -77.2906) (xy 124.2716 -77.2906) (xy 124.2716 -76.8842) (xy 123.8906 -76.8842)
+					(xy 515.813 117.7168) (xy 516.194 117.7168) (xy 516.194 118.1232) (xy 515.813 118.1232)
 				)
 			)
 		)
@@ -5930,7 +5929,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "0e2e7975-b843-415c-a544-06215927f135")
-		(at 93.7 142.25 -90)
+		(at 39.75 207.5625 -90)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C70"
 			(at 2.2 0 0)
@@ -6215,7 +6214,7 @@
 			)
 			(polygon
 				(pts
-					(xy 94.0937 141.9579) (xy 94.0937 142.5421) (xy 93.3063 142.5421) (xy 93.3063 141.9579)
+					(xy 40.1437 207.2704) (xy 40.1437 207.8546) (xy 39.3563 207.8546) (xy 39.3563 207.2704)
 				)
 			)
 		)
@@ -6224,7 +6223,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GRM0335_MUR"
 		(layer "F.Cu")
 		(uuid "100de4cf-4a74-4075-8781-524f3f264b52")
-		(at 124.8237 -50.4141)
+		(at 440.2987 112.7809)
 		(tags "GRM0335C1H6R8CA01D ")
 		(property "Reference" "C103"
 			(at 0 0 0)
@@ -6520,7 +6519,7 @@
 			)
 			(polygon
 				(pts
-					(xy 124.7602 -50.5284) (xy 124.8872 -50.5284) (xy 124.8872 -50.2998) (xy 124.7602 -50.2998)
+					(xy 440.2352 112.6666) (xy 440.3622 112.6666) (xy 440.3622 112.8952) (xy 440.2352 112.8952)
 				)
 			)
 		)
@@ -6529,7 +6528,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "113ad100-fbdf-4265-b09f-7593a61a6b71")
-		(at 93.025 -38.285)
+		(at 53.38 52.48)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R86"
@@ -6716,7 +6715,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GRM0335_MUR"
 		(layer "F.Cu")
 		(uuid "11e3968a-b2b6-411b-bcff-f9fe9db10c42")
-		(at 124.8237 -52.4047)
+		(at 440.2987 110.7903)
 		(tags "GRM0335C1H6R8CA01D ")
 		(property "Reference" "C101"
 			(at 0 0 0)
@@ -7012,7 +7011,7 @@
 			)
 			(polygon
 				(pts
-					(xy 124.7602 -52.519) (xy 124.8872 -52.519) (xy 124.8872 -52.2904) (xy 124.7602 -52.2904)
+					(xy 440.2352 110.676) (xy 440.3622 110.676) (xy 440.3622 110.9046) (xy 440.2352 110.9046)
 				)
 			)
 		)
@@ -7021,7 +7020,7 @@
 	(footprint "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
 		(layer "F.Cu")
 		(uuid "128269c9-f6b6-4e15-b7e7-736b41b3eecc")
-		(at 106.84 -41.68)
+		(at 67.195 49.085)
 		(descr "DCDC-Converter, RECOM, RECOM_R-78B-2.0, SIP-3, pitch 2.54mm, package size 11.5x8.5x17.5mm^3, https://www.recom-power.com/pdf/Innoline/R-78Bxx-2.0.pdf")
 		(tags "dc-dc recom buck sip-3 pitch 2.54mm")
 		(property "Reference" "R81"
@@ -7267,7 +7266,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "12c08eb2-b7d5-4e03-98df-46dca564d642")
-		(at 184.6873 -83.9187)
+		(at 224.8966 185.2949)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R28"
 			(at 0 0 0)
@@ -7541,7 +7540,7 @@
 			)
 			(polygon
 				(pts
-					(xy 184.3952 -84.4648) (xy 184.9794 -84.4648) (xy 184.9794 -83.3726) (xy 184.3952 -83.3726)
+					(xy 224.6045 184.7488) (xy 225.1887 184.7488) (xy 225.1887 185.841) (xy 224.6045 185.841)
 				)
 			)
 		)
@@ -7550,7 +7549,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "12eaae23-8feb-41e8-8906-3bd624ad3fff")
-		(at 119.6 123.9293 90)
+		(at 65.65 189.2418 90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C67"
 			(at 1.8793 0.1 0)
@@ -7835,7 +7834,7 @@
 			)
 			(polygon
 				(pts
-					(xy 119.3714 124.0436) (xy 119.3714 123.815) (xy 119.8286 123.815) (xy 119.8286 124.0436)
+					(xy 65.4214 189.3561) (xy 65.4214 189.1275) (xy 65.8786 189.1275) (xy 65.8786 189.3561)
 				)
 			)
 		)
@@ -7844,7 +7843,7 @@
 	(footprint "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
 		(layer "F.Cu")
 		(uuid "14111b9e-c9c3-4d3c-9fc4-d26816c2121e")
-		(at 106.84 -31.545)
+		(at 67.195 59.22)
 		(descr "DCDC-Converter, RECOM, RECOM_R-78B-2.0, SIP-3, pitch 2.54mm, package size 11.5x8.5x17.5mm^3, https://www.recom-power.com/pdf/Innoline/R-78Bxx-2.0.pdf")
 		(tags "dc-dc recom buck sip-3 pitch 2.54mm")
 		(property "Reference" "R82"
@@ -8091,7 +8090,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "1484218a-9687-48a8-8c88-979919bb416b")
-		(at 180.3091 -86.7729)
+		(at 220.5184 182.4407)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R20"
 			(at 0 0 0)
@@ -8365,7 +8364,7 @@
 			)
 			(polygon
 				(pts
-					(xy 180.017 -87.319) (xy 180.6012 -87.319) (xy 180.6012 -86.2268) (xy 180.017 -86.2268)
+					(xy 220.2263 181.8946) (xy 220.8105 181.8946) (xy 220.8105 182.9868) (xy 220.2263 182.9868)
 				)
 			)
 		)
@@ -8374,7 +8373,7 @@
 	(footprint "Connector_Card:microSD_HC_Wuerth_693072010801"
 		(layer "F.Cu")
 		(uuid "14fa7d57-384b-404d-90b9-7468f14647ff")
-		(at 124.505 -12.32)
+		(at 84.86 78.445)
 		(descr "http://katalog.we-online.de/em/datasheet/693072010801.pdf")
 		(tags "Micro SD Wuerth Wurth Würth")
 		(property "Reference" "J18"
@@ -8874,7 +8873,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "1614224a-dd59-4323-8874-7c85d2c17e19")
-		(at 194.1683 -92.2013)
+		(at 220.7709 238)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R2"
 			(at 0 0 0)
@@ -9168,7 +9167,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -92.849) (xy 194.7144 -92.849) (xy 194.7144 -91.5536) (xy 193.6222 -91.5536)
+					(xy 220.2248 237.3523) (xy 221.317 237.3523) (xy 221.317 238.6477) (xy 220.2248 238.6477)
 				)
 			)
 		)
@@ -9177,7 +9176,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "17e628b7-1baf-47ab-94ee-bf9d6d10c505")
-		(at 184.6873 -78.2103)
+		(at 224.8966 191.0033)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R34"
 			(at 0 0 0)
@@ -9451,7 +9450,7 @@
 			)
 			(polygon
 				(pts
-					(xy 184.3952 -78.7564) (xy 184.9794 -78.7564) (xy 184.9794 -77.6642) (xy 184.3952 -77.6642)
+					(xy 224.6045 190.4572) (xy 225.1887 190.4572) (xy 225.1887 191.5494) (xy 224.6045 191.5494)
 				)
 			)
 		)
@@ -9460,7 +9459,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:TO252_FDD_ONS"
 		(layer "F.Cu")
 		(uuid "189cf2b8-dcea-4c42-ae0e-8cd6123bec65")
-		(at 130.7057 -107.9549)
+		(at 446.1807 55.2401)
 		(tags "FDD4685 ")
 		(property "Reference" "Q7"
 			(at 0 0 0)
@@ -10020,7 +10019,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "1b5d07ee-989e-4faa-9c1c-b92f5da7a284")
-		(at 198.4449 -86.0865)
+		(at 225.0475 244.1148)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R10"
 			(at 0 0 0)
@@ -10314,7 +10313,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.8988 -86.7342) (xy 198.991 -86.7342) (xy 198.991 -85.4388) (xy 197.8988 -85.4388)
+					(xy 224.5014 243.4671) (xy 225.5936 243.4671) (xy 225.5936 244.7625) (xy 224.5014 244.7625)
 				)
 			)
 		)
@@ -10323,7 +10322,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "1cdcbf5b-06b1-47ea-8d7a-102204d29578")
-		(at 194.1683 -76.9143)
+		(at 220.7709 253.287)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R7"
 			(at 0 0 0)
@@ -10617,7 +10616,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -77.562) (xy 194.7144 -77.562) (xy 194.7144 -76.2666) (xy 193.6222 -76.2666)
+					(xy 220.2248 252.6393) (xy 221.317 252.6393) (xy 221.317 253.9347) (xy 220.2248 253.9347)
 				)
 			)
 		)
@@ -10626,7 +10625,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "1e74b27f-4b38-4982-8e5e-222d2357321b")
-		(at 186.5725 -56.742)
+		(at 449.258201 258.516998)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C55"
 			(at 0 0 0)
@@ -10911,7 +10910,7 @@
 			)
 			(polygon
 				(pts
-					(xy 186.4582 -56.9706) (xy 186.6868 -56.9706) (xy 186.6868 -56.5134) (xy 186.4582 -56.5134)
+					(xy 449.143901 258.288398) (xy 449.372501 258.288398) (xy 449.372501 258.745598) (xy 449.143901 258.745598)
 				)
 			)
 		)
@@ -10920,7 +10919,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
 		(layer "F.Cu")
 		(uuid "1f00f2c3-6a88-411f-ad44-3d71c20a26eb")
-		(at 161.8258 -93.319)
+		(at 553.7482 101.6884)
 		(tags "CL10A106MA8NRNC ")
 		(property "Reference" "C36"
 			(at 0 0 0)
@@ -11225,7 +11224,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.3766 -93.6682) (xy 162.275 -93.6682) (xy 162.275 -92.9698) (xy 161.3766 -92.9698)
+					(xy 553.299 101.3392) (xy 554.1974 101.3392) (xy 554.1974 102.0376) (xy 553.299 102.0376)
 				)
 			)
 		)
@@ -11234,7 +11233,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "1f4f88ee-e793-493d-be54-5bee9f71e54c")
-		(at 193.7365 -94.8368)
+		(at 220.3391 235.3645)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C9"
 			(at 0 0 0)
@@ -11519,7 +11518,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -95.0654) (xy 193.8508 -95.0654) (xy 193.8508 -94.6082) (xy 193.6222 -94.6082)
+					(xy 220.2248 235.1359) (xy 220.4534 235.1359) (xy 220.4534 235.5931) (xy 220.2248 235.5931)
 				)
 			)
 		)
@@ -11528,7 +11527,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "1fa45881-83a8-4152-8eef-2e1617ae6553")
-		(at 93.025 -111.615)
+		(at 408.5 51.58)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R100"
@@ -11715,7 +11714,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "20330943-97ac-4387-94ce-c8be71ceefcc")
-		(at 120.6955 -79.2304)
+		(at 436.1705 83.9646)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C98"
 			(at 0 0 0)
@@ -12000,7 +11999,7 @@
 			)
 			(polygon
 				(pts
-					(xy 120.5812 -79.459) (xy 120.8098 -79.459) (xy 120.8098 -79.0018) (xy 120.5812 -79.0018)
+					(xy 436.0562 83.736) (xy 436.2848 83.736) (xy 436.2848 84.1932) (xy 436.0562 84.1932)
 				)
 			)
 		)
@@ -12009,7 +12008,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
 		(layer "F.Cu")
 		(uuid "20a715bf-54cb-4786-9e82-0a3a4431b3a5")
-		(at 161.8258 -90.8586)
+		(at 553.7482 104.1488)
 		(tags "CL10A106MA8NRNC ")
 		(property "Reference" "C37"
 			(at 0 0 0)
@@ -12314,7 +12313,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.3766 -91.2078) (xy 162.275 -91.2078) (xy 162.275 -90.5094) (xy 161.3766 -90.5094)
+					(xy 553.299 103.7996) (xy 554.1974 103.7996) (xy 554.1974 104.498) (xy 553.299 104.498)
 				)
 			)
 		)
@@ -12323,7 +12322,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "21dfbf58-14c0-4792-b4d7-cae51edf11c5")
-		(at 93.025 -17.435)
+		(at 53.38 73.33)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R99"
@@ -12510,7 +12509,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:PS2811-1_REN"
 		(layer "F.Cu")
 		(uuid "229b0203-9199-4a64-b940-3623362df51c")
-		(at 173.2907 -106.7136)
+		(at 213.5 162.5)
 		(tags "PS2811-1-F3-A ")
 		(property "Reference" "U2"
 			(at 0 0 0)
@@ -13060,7 +13059,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "237305c1-4032-4cdd-bf6d-3239a3d836d9")
-		(at 155.6369 -59.166)
+		(at 547.5593 135.8414)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C44"
 			(at 0 0 0)
@@ -13356,7 +13355,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -59.3946) (xy 155.7512 -59.3946) (xy 155.7512 -58.9374) (xy 155.5226 -58.9374)
+					(xy 547.445 135.6128) (xy 547.6736 135.6128) (xy 547.6736 136.07) (xy 547.445 136.07)
 				)
 			)
 		)
@@ -13365,7 +13364,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "244d95d7-25ae-42ca-b519-be28cd150b2f")
-		(at 194.1683 -89.1439)
+		(at 220.7709 241.0574)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R3"
 			(at 0 0 0)
@@ -13659,7 +13658,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -89.7916) (xy 194.7144 -89.7916) (xy 194.7144 -88.4962) (xy 193.6222 -88.4962)
+					(xy 220.2248 240.4097) (xy 221.317 240.4097) (xy 221.317 241.7051) (xy 220.2248 241.7051)
 				)
 			)
 		)
@@ -13668,7 +13667,7 @@
 	(footprint "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
 		(layer "F.Cu")
 		(uuid "244df0ad-ca7d-4836-92f0-ab2d42bee016")
-		(at 123.885 -59.255)
+		(at 326.4325 188.805)
 		(descr "DFN, 8 Pin (http://ww1.microchip.com/downloads/en/DeviceDoc/8L_DFN_2x3x0_9_MC_C04-123C.pdf)")
 		(tags "DFN NoLead")
 		(property "Reference" "U29"
@@ -14049,7 +14048,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "25736020-ca15-4e2a-a43b-8b4cfcfa7730")
-		(at 197.6799 -106.1835)
+		(at 237.8892 163.0301)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R31"
 			(at 0 0 0)
@@ -14354,7 +14353,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.2354 -106.8058) (xy 198.1244 -106.8058) (xy 198.1244 -105.5612) (xy 197.2354 -105.5612)
+					(xy 237.4447 162.4078) (xy 238.3337 162.4078) (xy 238.3337 163.6524) (xy 237.4447 163.6524)
 				)
 			)
 		)
@@ -14363,7 +14362,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "28c8a426-ed96-4392-a5b5-ad7a2c9cadf7")
-		(at 93.025 -4.925)
+		(at 53.38 85.84)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R135"
@@ -14550,7 +14549,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:LSM6"
 		(layer "F.Cu")
 		(uuid "2973c12d-ddbd-4b00-9162-5e7cbcc0d9fe")
-		(at 175.72 -71.315)
+		(at 316.9528 257.927)
 		(property "Reference" "U8"
 			(at 0.49 -2.308 0)
 			(layer "F.SilkS")
@@ -15086,7 +15085,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "2c20b0fd-ea9e-48e9-8021-08a656f55b27")
-		(at 155.6369 -65.8236)
+		(at 552.5593 70.6392)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C20"
 			(at 0 0 0)
@@ -15382,7 +15381,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -66.0522) (xy 155.7512 -66.0522) (xy 155.7512 -65.595) (xy 155.5226 -65.595)
+					(xy 552.445 70.4106) (xy 552.6736 70.4106) (xy 552.6736 70.8678) (xy 552.445 70.8678)
 				)
 			)
 		)
@@ -15391,7 +15390,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "2d2fbbc2-0292-4641-91dd-b18ec8f8dde4")
-		(at 110.4565 -74.792)
+		(at 507.3789 61.6708)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C14"
 			(at 0 0 0)
@@ -15676,7 +15675,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.3422 -75.0206) (xy 110.5708 -75.0206) (xy 110.5708 -74.5634) (xy 110.3422 -74.5634)
+					(xy 507.2646 61.4422) (xy 507.4932 61.4422) (xy 507.4932 61.8994) (xy 507.2646 61.8994)
 				)
 			)
 		)
@@ -15685,7 +15684,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "2d84c657-1081-4f4b-8f4c-c89a2c6e97b0")
-		(at 116.765 -94.935)
+		(at 218.9225 64.705)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R130"
@@ -15872,7 +15871,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GRT188R_MUR_22"
 		(layer "F.Cu")
 		(uuid "2daa4772-29f0-462e-aa68-944ce56429d2")
-		(at 133.1375 6.8955)
+		(at 93.4925 97.6605)
 		(tags "GRT188R61H225KE13D ")
 		(property "Reference" "C74"
 			(at 0 0 0)
@@ -16157,7 +16156,7 @@
 			)
 			(polygon
 				(pts
-					(xy 132.8454 6.451) (xy 133.4296 6.451) (xy 133.4296 7.34) (xy 132.8454 7.34)
+					(xy 93.2004 97.216) (xy 93.7846 97.216) (xy 93.7846 98.105) (xy 93.2004 98.105)
 				)
 			)
 		)
@@ -16166,7 +16165,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "2dcb4341-5120-4051-ad2d-93f1cdca8d0c")
-		(at 155.6369 -68.0428)
+		(at 552.5593 68.42)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C19"
 			(at 0 0 0)
@@ -16462,7 +16461,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -68.2714) (xy 155.7512 -68.2714) (xy 155.7512 -67.8142) (xy 155.5226 -67.8142)
+					(xy 552.445 68.1914) (xy 552.6736 68.1914) (xy 552.6736 68.6486) (xy 552.445 68.6486)
 				)
 			)
 		)
@@ -16471,7 +16470,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "2e26a2b1-6eed-49d4-8071-7b098cd2d47b")
-		(at 92.1 142.25 -90)
+		(at 38.15 207.5625 -90)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C72"
 			(at 2.2 0 0)
@@ -16756,7 +16755,7 @@
 			)
 			(polygon
 				(pts
-					(xy 92.4937 141.9579) (xy 92.4937 142.5421) (xy 91.7063 142.5421) (xy 91.7063 141.9579)
+					(xy 38.5437 207.2704) (xy 38.5437 207.8546) (xy 37.7563 207.8546) (xy 37.7563 207.2704)
 				)
 			)
 		)
@@ -16765,7 +16764,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "2f005cca-282d-4e68-8f0a-114da10f8884")
-		(at 95.643801 -76.9598)
+		(at 197.801301 82.6802)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M1"
 			(at 0 0 0)
@@ -17407,7 +17406,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "309f03bf-5b61-402a-83be-75747f58e1ad")
-		(at 95.8 140.05 180)
+		(at 41.85 205.3625 180)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C60"
 			(at 2.9 0 0)
@@ -17692,7 +17691,7 @@
 			)
 			(polygon
 				(pts
-					(xy 95.9143 140.2786) (xy 95.6857 140.2786) (xy 95.6857 139.8214) (xy 95.9143 139.8214)
+					(xy 41.9643 205.5911) (xy 41.7357 205.5911) (xy 41.7357 205.1339) (xy 41.9643 205.1339)
 				)
 			)
 		)
@@ -17701,7 +17700,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "314819f8-bc34-4f2b-b1e9-45e878052c09")
-		(at 170.6999 -62.8669)
+		(at 392.0611 265.0943)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R61"
 			(at 0 0 0)
@@ -18006,7 +18005,7 @@
 			)
 			(polygon
 				(pts
-					(xy 170.2554 -63.4892) (xy 171.1444 -63.4892) (xy 171.1444 -62.2446) (xy 170.2554 -62.2446)
+					(xy 391.6166 264.472) (xy 392.5056 264.472) (xy 392.5056 265.7166) (xy 391.6166 265.7166)
 				)
 			)
 		)
@@ -18015,7 +18014,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR"
 		(layer "F.Cu")
 		(uuid "320af782-c90a-4b15-a84d-746f8f9d5c60")
-		(at 124.0811 -70.5822)
+		(at 329.5992 115.721799)
 		(tags "GRM155R71E473KA88D ")
 		(property "Reference" "C107"
 			(at 0 0 0)
@@ -18300,7 +18299,7 @@
 			)
 			(polygon
 				(pts
-					(xy 123.8906 -70.7854) (xy 124.2716 -70.7854) (xy 124.2716 -70.379) (xy 123.8906 -70.379)
+					(xy 329.4087 115.518599) (xy 329.7897 115.518599) (xy 329.7897 115.924999) (xy 329.4087 115.924999)
 				)
 			)
 		)
@@ -18309,7 +18308,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "33786631-861c-4c46-98aa-04e4d71c0353")
-		(at 99.1793 122.05 180)
+		(at 45.2293 187.3625 180)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C58"
 			(at 2.8 0 0)
@@ -18594,7 +18593,7 @@
 			)
 			(polygon
 				(pts
-					(xy 99.2936 122.2786) (xy 99.065 122.2786) (xy 99.065 121.8214) (xy 99.2936 121.8214)
+					(xy 45.3436 187.5911) (xy 45.115 187.5911) (xy 45.115 187.1339) (xy 45.3436 187.1339)
 				)
 			)
 		)
@@ -18603,7 +18602,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "35631267-4740-4bb0-9f7f-f4963faa72c1")
-		(at 183.1595 -58.9612)
+		(at 404.5207 269)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C27"
 			(at 0 0 0)
@@ -18888,7 +18887,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.0452 -59.1898) (xy 183.2738 -59.1898) (xy 183.2738 -58.7326) (xy 183.0452 -58.7326)
+					(xy 404.4064 268.7714) (xy 404.635 268.7714) (xy 404.635 269.2286) (xy 404.4064 269.2286)
 				)
 			)
 		)
@@ -18897,7 +18896,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "36a9b4fe-c57b-49e6-97b2-547d85b78646")
-		(at 93.025 -103.275)
+		(at 408.5 59.92)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R102"
@@ -19084,7 +19083,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "374cd7b0-f598-4570-9043-b17d472cd593")
-		(at 110.4565 -70.3536)
+		(at 502.3789 124.6538)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C39"
 			(at 0 0 0)
@@ -19369,7 +19368,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.3422 -70.5822) (xy 110.5708 -70.5822) (xy 110.5708 -70.125) (xy 110.3422 -70.125)
+					(xy 502.2646 124.4252) (xy 502.4932 124.4252) (xy 502.4932 124.8824) (xy 502.2646 124.8824)
 				)
 			)
 		)
@@ -19378,7 +19377,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:PS2811-1_REN"
 		(layer "F.Cu")
 		(uuid "394c92d3-ac44-4471-abe4-c10a6b95e767")
-		(at 173.2907 -92.7408)
+		(at 213.5 176.4728)
 		(tags "PS2811-1-F3-A ")
 		(property "Reference" "U5"
 			(at 0 0 0)
@@ -19928,7 +19927,7 @@
 	(footprint "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 		(layer "F.Cu")
 		(uuid "39aae341-39fd-4532-83dc-241ab4c9c5ee")
-		(at 162.09 -59.335)
+		(at 364.6375 188.725)
 		(descr "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)")
 		(tags "TSSOP SO JEDEC-MO-153-AB Texas_PW0016A Microchip-ST Toshiba-TSSOP16-P-0044-0.65A NXP-SOT403-1 Infineon-P-TSSOP-16-800")
 		(property "Reference" "U30"
@@ -20352,7 +20351,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "39ab6030-4b4d-4d6e-8e5c-536675319637")
-		(at 93.025 -42.455)
+		(at 53.38 48.31)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R85"
@@ -20539,7 +20538,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "39bf40e8-18f4-473c-af29-94ebe07a4d10")
-		(at 183.1595 -56.742)
+		(at 404.5207 271.2192)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C28"
 			(at 0 0 0)
@@ -20824,7 +20823,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.0452 -56.9706) (xy 183.2738 -56.9706) (xy 183.2738 -56.5134) (xy 183.0452 -56.5134)
+					(xy 404.4064 270.9906) (xy 404.635 270.9906) (xy 404.635 271.4478) (xy 404.4064 271.4478)
 				)
 			)
 		)
@@ -20833,7 +20832,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "3a318548-54ea-49f7-bf20-0500e3d8b8f1")
-		(at 184.1867 -72.1153)
+		(at 405.5479 255.8459)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C29"
 			(at 0 0 0)
@@ -21118,7 +21117,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.8946 -72.509) (xy 184.4788 -72.509) (xy 184.4788 -71.7216) (xy 183.8946 -71.7216)
+					(xy 405.2558 255.4522) (xy 405.84 255.4522) (xy 405.84 256.2396) (xy 405.2558 256.2396)
 				)
 			)
 		)
@@ -21127,7 +21126,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "3b157b8c-3ae5-4361-b5ad-894e67bd5236")
-		(at 104.895 -94.935)
+		(at 207.0525 64.705)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R122"
@@ -21314,7 +21313,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "3d172d62-0502-4e2f-a58a-7d695c68b604")
-		(at 114.8601 -63.5353)
+		(at 217.0176 96.1047)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C111"
 			(at 0 0 0)
@@ -21599,7 +21598,7 @@
 			)
 			(polygon
 				(pts
-					(xy 114.568 -63.929) (xy 115.1522 -63.929) (xy 115.1522 -63.1416) (xy 114.568 -63.1416)
+					(xy 216.7255 95.711) (xy 217.3097 95.711) (xy 217.3097 96.4984) (xy 216.7255 96.4984)
 				)
 			)
 		)
@@ -21608,7 +21607,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "3d54cc15-f839-4e34-b1b9-dac648e170d6")
-		(at 93.025 -9.095)
+		(at 53.38 81.67)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R134"
@@ -21795,7 +21794,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "40f57fdb-ea72-466f-ae11-4d4f9a93deb2")
-		(at 95.643801 -56.6786)
+		(at 197.801301 102.9614)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M4"
 			(at 0 0 0)
@@ -22437,7 +22436,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "411be180-46f1-4601-b956-e420b15b06e5")
-		(at 135.3499 -18.6867)
+		(at 95.7049 72.0783)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R91"
 			(at 0 0 0)
@@ -22742,7 +22741,7 @@
 			)
 			(polygon
 				(pts
-					(xy 134.9054 -19.309) (xy 135.7944 -19.309) (xy 135.7944 -18.0644) (xy 134.9054 -18.0644)
+					(xy 95.2604 71.456) (xy 96.1494 71.456) (xy 96.1494 72.7006) (xy 95.2604 72.7006)
 				)
 			)
 		)
@@ -22751,7 +22750,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
 		(layer "F.Cu")
 		(uuid "419ebc3f-53ae-4d48-ba17-a5b867d6beae")
-		(at 161.8258 -95.7794)
+		(at 551.9078 51.3804)
 		(tags "CL10A106MA8NRNC ")
 		(property "Reference" "C11"
 			(at 0 0 0)
@@ -23056,7 +23055,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.3766 -96.1286) (xy 162.275 -96.1286) (xy 162.275 -95.4302) (xy 161.3766 -95.4302)
+					(xy 551.4586 51.0312) (xy 552.357 51.0312) (xy 552.357 51.7296) (xy 551.4586 51.7296)
 				)
 			)
 		)
@@ -23065,7 +23064,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "432b0a1b-9153-42a0-a5dc-3414ba7ebc35")
-		(at 121.6 137.85)
+		(at 67.65 203.1625)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C65"
 			(at 2.6 0.1 0)
@@ -23350,7 +23349,7 @@
 			)
 			(polygon
 				(pts
-					(xy 121.4857 137.6214) (xy 121.7143 137.6214) (xy 121.7143 138.0786) (xy 121.4857 138.0786)
+					(xy 67.5357 202.9339) (xy 67.7643 202.9339) (xy 67.7643 203.3911) (xy 67.5357 203.3911)
 				)
 			)
 		)
@@ -23359,7 +23358,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "44425242-5d2b-43f0-8931-f1cd7099bc5d")
-		(at 121 132.75 -90)
+		(at 67.05 198.0625 -90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C68"
 			(at 0.7 -2.7 0)
@@ -23644,7 +23643,7 @@
 			)
 			(polygon
 				(pts
-					(xy 121.2286 132.6357) (xy 121.2286 132.8643) (xy 120.7714 132.8643) (xy 120.7714 132.6357)
+					(xy 67.2786 197.9482) (xy 67.2786 198.1768) (xy 66.8214 198.1768) (xy 66.8214 197.9482)
 				)
 			)
 		)
@@ -23653,7 +23652,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "45e723d7-fb4d-4877-9bf9-b3e04f829b51")
-		(at 183.1595 -61.1804)
+		(at 324.3923 268.0616)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C26"
 			(at 0 0 0)
@@ -23938,7 +23937,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.0452 -61.409) (xy 183.2738 -61.409) (xy 183.2738 -60.9518) (xy 183.0452 -60.9518)
+					(xy 324.278 267.833) (xy 324.5066 267.833) (xy 324.5066 268.2902) (xy 324.278 268.2902)
 				)
 			)
 		)
@@ -23947,7 +23946,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "477c8279-4846-4968-a1d8-94164bbd4fae")
-		(at 198.4449 -89.1439)
+		(at 225.0475 241.0574)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R9"
 			(at 0 0 0)
@@ -24241,7 +24240,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.8988 -89.7916) (xy 198.991 -89.7916) (xy 198.991 -88.4962) (xy 197.8988 -88.4962)
+					(xy 224.5014 240.4097) (xy 225.5936 240.4097) (xy 225.5936 241.7051) (xy 224.5014 241.7051)
 				)
 			)
 		)
@@ -24250,7 +24249,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "47984df6-35ad-4aca-8605-d49009953138")
-		(at 202.7215 -83.0291)
+		(at 229.3241 247.1722)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R17"
 			(at 0 0 0)
@@ -24544,7 +24543,7 @@
 			)
 			(polygon
 				(pts
-					(xy 202.1754 -83.6768) (xy 203.2676 -83.6768) (xy 203.2676 -82.3814) (xy 202.1754 -82.3814)
+					(xy 228.778 246.5245) (xy 229.8702 246.5245) (xy 229.8702 247.8199) (xy 228.778 247.8199)
 				)
 			)
 		)
@@ -24553,7 +24552,7 @@
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "47dc57a6-b5d1-4e1c-b449-f5667b225faf")
-		(at 179.995 -98.825)
+		(at 220.2043 170.3886)
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D4"
@@ -24855,7 +24854,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "4a009221-6abb-4244-af32-02b7400b638f")
-		(at 186.5725 -58.9612)
+		(at 407.9337 269)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C34"
 			(at 0 0 0)
@@ -25140,7 +25139,7 @@
 			)
 			(polygon
 				(pts
-					(xy 186.4582 -59.1898) (xy 186.6868 -59.1898) (xy 186.6868 -58.7326) (xy 186.4582 -58.7326)
+					(xy 407.8194 268.7714) (xy 408.048 268.7714) (xy 408.048 269.2286) (xy 407.8194 269.2286)
 				)
 			)
 		)
@@ -25149,7 +25148,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "4c4a7afc-d33c-487e-b256-ac5e9651f4a6")
-		(at 198.4449 -83.0291)
+		(at 225.0475 247.1722)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R11"
 			(at 0 0 0)
@@ -25443,7 +25442,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.8988 -83.6768) (xy 198.991 -83.6768) (xy 198.991 -82.3814) (xy 197.8988 -82.3814)
+					(xy 224.5014 246.5245) (xy 225.5936 246.5245) (xy 225.5936 247.8199) (xy 224.5014 247.8199)
 				)
 			)
 		)
@@ -25452,7 +25451,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "4fb82310-dd67-464b-b98a-0e8e081e7e65")
-		(at 193.7365 -103.7136)
+		(at 220.3391 226.4877)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C5"
 			(at 0 0 0)
@@ -25737,7 +25736,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -103.9422) (xy 193.8508 -103.9422) (xy 193.8508 -103.485) (xy 193.6222 -103.485)
+					(xy 220.2248 226.2591) (xy 220.4534 226.2591) (xy 220.4534 226.7163) (xy 220.2248 226.7163)
 				)
 			)
 		)
@@ -25746,7 +25745,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:TO252_FDD_ONS"
 		(layer "F.Cu")
 		(uuid "4fcb7cdb-2dfd-41d8-a145-f82ce3f1bb39")
-		(at 147.4885 -107.9549)
+		(at 462.9635 55.2401)
 		(tags "FDD4685 ")
 		(property "Reference" "Q9"
 			(at 0 0 0)
@@ -26306,7 +26305,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "50cc112a-1eae-43d0-ac09-f3dbfd28c5af")
-		(at 155.6369 -74.7004)
+		(at 552.5593 61.7624)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C16"
 			(at 0 0 0)
@@ -26602,7 +26601,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -74.929) (xy 155.7512 -74.929) (xy 155.7512 -74.4718) (xy 155.5226 -74.4718)
+					(xy 552.445 61.5338) (xy 552.6736 61.5338) (xy 552.6736 61.991) (xy 552.445 61.991)
 				)
 			)
 		)
@@ -26611,7 +26610,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
 		(layer "F.Cu")
 		(uuid "52d049ea-092e-44d6-8878-ba829aee69ff")
-		(at 161.8258 -85.9378)
+		(at 263.9833 73.7022)
 		(tags "CL10A106MA8NRNC ")
 		(property "Reference" "C49"
 			(at 0 0 0)
@@ -26916,7 +26915,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.3766 -86.287) (xy 162.275 -86.287) (xy 162.275 -85.5886) (xy 161.3766 -85.5886)
+					(xy 263.5341 73.353) (xy 264.4325 73.353) (xy 264.4325 74.0514) (xy 263.5341 74.0514)
 				)
 			)
 		)
@@ -26925,7 +26924,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR"
 		(layer "F.Cu")
 		(uuid "5357194d-9ba0-4846-be70-bf82477d5f6f")
-		(at 124.0811 -68.4138)
+		(at 329.5992 117.890199)
 		(tags "GRM155R71E473KA88D ")
 		(property "Reference" "C108"
 			(at 0 0 0)
@@ -27210,7 +27209,7 @@
 			)
 			(polygon
 				(pts
-					(xy 123.8906 -68.617) (xy 124.2716 -68.617) (xy 124.2716 -68.2106) (xy 123.8906 -68.2106)
+					(xy 329.4087 117.686999) (xy 329.7897 117.686999) (xy 329.7897 118.093399) (xy 329.4087 118.093399)
 				)
 			)
 		)
@@ -27219,7 +27218,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
 		(layer "F.Cu")
 		(uuid "5401ff65-1fe0-4171-b8bc-86cfc58a654c")
-		(at 161.8258 -98.2398)
+		(at 551.9078 48.92)
 		(tags "CL10A106MA8NRNC ")
 		(property "Reference" "C10"
 			(at 0 0 0)
@@ -27524,7 +27523,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.3766 -98.589) (xy 162.275 -98.589) (xy 162.275 -97.8906) (xy 161.3766 -97.8906)
+					(xy 551.4586 48.5708) (xy 552.357 48.5708) (xy 552.357 49.2692) (xy 551.4586 49.2692)
 				)
 			)
 		)
@@ -27533,7 +27532,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "547cf86d-a0ff-445d-beda-c465be9706b0")
-		(at 184.6873 -86.7729)
+		(at 224.8966 182.4407)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R27"
 			(at 0 0 0)
@@ -27807,7 +27806,7 @@
 			)
 			(polygon
 				(pts
-					(xy 184.3952 -87.319) (xy 184.9794 -87.319) (xy 184.9794 -86.2268) (xy 184.3952 -86.2268)
+					(xy 224.6045 181.8946) (xy 225.1887 181.8946) (xy 225.1887 182.9868) (xy 224.6045 182.9868)
 				)
 			)
 		)
@@ -27816,7 +27815,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR_10p"
 		(layer "F.Cu")
 		(uuid "56bcd109-daef-4cdf-9033-2a864daa3bae")
-		(at 98.0411 8.9194)
+		(at 58.3961 99.6844)
 		(tags "GRM1555C1H100FA01D ")
 		(property "Reference" "C95"
 			(at 0 0 0)
@@ -28101,7 +28100,7 @@
 			)
 			(polygon
 				(pts
-					(xy 97.8506 8.7162) (xy 98.2316 8.7162) (xy 98.2316 9.1226) (xy 97.8506 9.1226)
+					(xy 58.2056 99.4812) (xy 58.5866 99.4812) (xy 58.5866 99.8876) (xy 58.2056 99.8876)
 				)
 			)
 		)
@@ -28110,7 +28109,7 @@
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "576f10f8-2f44-4c9b-9b3a-bca74ade2946")
-		(at 90.5625 120.25 180)
+		(at 36.6125 185.5625 180)
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C57"
@@ -28268,7 +28267,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "5790eb5c-2bac-4a26-811a-e5956ede696d")
-		(at 155.6369 -56.9468)
+		(at 547.5593 138.0606)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C45"
 			(at 0 0 0)
@@ -28564,7 +28563,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -57.1754) (xy 155.7512 -57.1754) (xy 155.7512 -56.7182) (xy 155.5226 -56.7182)
+					(xy 547.445 137.832) (xy 547.6736 137.832) (xy 547.6736 138.2892) (xy 547.445 138.2892)
 				)
 			)
 		)
@@ -28573,7 +28572,7 @@
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5862e314-1dc8-420c-b361-91737bfc60fc")
-		(at 179.995 -90.325)
+		(at 220.2043 178.8886)
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D6"
@@ -28875,7 +28874,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "58b9c8c9-8f3c-414e-a265-b9c6880f3c22")
-		(at 110.4565 -65.9152)
+		(at 212.614 93.7248)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C47"
 			(at 0 0 0)
@@ -29160,7 +29159,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.3422 -66.1438) (xy 110.5708 -66.1438) (xy 110.5708 -65.6866) (xy 110.3422 -65.6866)
+					(xy 212.4997 93.4962) (xy 212.7283 93.4962) (xy 212.7283 93.9534) (xy 212.4997 93.9534)
 				)
 			)
 		)
@@ -29169,7 +29168,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "597e2080-3eed-4823-a70f-ea1d724721f9")
-		(at 104.895 -90.765)
+		(at 207.0525 68.875)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R123"
@@ -29356,7 +29355,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "59bd92ae-637e-4d18-ad73-ae2c9d89f37e")
-		(at 202.7215 -86.0865)
+		(at 229.3241 244.1148)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R16"
 			(at 0 0 0)
@@ -29650,7 +29649,7 @@
 			)
 			(polygon
 				(pts
-					(xy 202.1754 -86.7342) (xy 203.2676 -86.7342) (xy 203.2676 -85.4388) (xy 202.1754 -85.4388)
+					(xy 228.778 243.4671) (xy 229.8702 243.4671) (xy 229.8702 244.7625) (xy 228.778 244.7625)
 				)
 			)
 		)
@@ -29659,7 +29658,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "5aa9069b-fab9-4f9d-a963-315a118068ae")
-		(at 116.765 -111.615)
+		(at 218.9225 48.025)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R126"
@@ -29846,7 +29845,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "5b5ec46d-e987-4cd7-82dc-217c010b5879")
-		(at 193.7365 -112.5904)
+		(at 220.3391 217.6109)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C1"
 			(at 0 0 0)
@@ -30131,7 +30130,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -112.819) (xy 193.8508 -112.819) (xy 193.8508 -112.3618) (xy 193.6222 -112.3618)
+					(xy 220.2248 217.3823) (xy 220.4534 217.3823) (xy 220.4534 217.8395) (xy 220.2248 217.8395)
 				)
 			)
 		)
@@ -30140,7 +30139,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "5b799233-38e8-435b-b912-27b5aab6a514")
-		(at 112.4 147.2707 -90)
+		(at 58.45 212.5832 -90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C63"
 			(at 1.9 0 0)
@@ -30425,7 +30424,7 @@
 			)
 			(polygon
 				(pts
-					(xy 112.6286 147.1564) (xy 112.6286 147.385) (xy 112.1714 147.385) (xy 112.1714 147.1564)
+					(xy 58.6786 212.4689) (xy 58.6786 212.6975) (xy 58.2214 212.6975) (xy 58.2214 212.4689)
 				)
 			)
 		)
@@ -30434,7 +30433,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "5be09c2f-cadc-46aa-99dc-6655692bf159")
-		(at 184.1867 -69.5659)
+		(at 405.5479 258.3953)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C32"
 			(at 0 0 0)
@@ -30719,7 +30718,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.8946 -69.9596) (xy 184.4788 -69.9596) (xy 184.4788 -69.1722) (xy 183.8946 -69.1722)
+					(xy 405.2558 258.0016) (xy 405.84 258.0016) (xy 405.84 258.789) (xy 405.2558 258.789)
 				)
 			)
 		)
@@ -30728,7 +30727,7 @@
 	(footprint "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
 		(layer "F.Cu")
 		(uuid "5e0a1797-7a4e-4bf9-bac0-6feb29365bbb")
-		(at 128.43 7.845)
+		(at 88.785 98.61)
 		(descr "WDFN, 10 Pin (https://www.onsemi.com/pdf/datasheet/nis5420-d.pdf)")
 		(tags "WDFN NoLead")
 		(property "Reference" "J16"
@@ -31138,7 +31137,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:LIS3MDLTR"
 		(layer "F.Cu")
 		(uuid "60547b72-5670-4f28-8f5d-1d41083f510d")
-		(at 180.3 -67.84)
+		(at 401.6612 260.1212)
 		(property "Reference" "U12"
 			(at 0.04657 -1.73221 0)
 			(layer "F.SilkS")
@@ -31657,7 +31656,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "631937ef-acbb-435a-adb0-1602a8be7551")
-		(at 95.643801 -70.1994)
+		(at 197.801301 89.4406)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M2"
 			(at 0 0 0)
@@ -32299,7 +32298,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "64f27e7c-c0bb-450c-95fb-d213cc13700f")
-		(at 104.895 -103.275)
+		(at 207.0525 56.365)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R120"
@@ -32486,7 +32485,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "667ea346-d03f-4cfd-8e54-620d927a4c12")
-		(at 93.025 -13.265)
+		(at 53.38 77.5)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R133"
@@ -32673,7 +32672,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:PS2811-1_REN"
 		(layer "F.Cu")
 		(uuid "676af86f-606f-4e1a-b9a6-b397b7697cf4")
-		(at 173.2907 -102.056)
+		(at 213.5 167.1576)
 		(tags "PS2811-1-F3-A ")
 		(property "Reference" "U3"
 			(at 0 0 0)
@@ -33223,7 +33222,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "6978f244-0f77-40ff-a9fd-9dc385dc781a")
-		(at 93.025 -107.445)
+		(at 408.5 55.75)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R101"
@@ -33410,7 +33409,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "6e17030a-0e2d-47ab-9f96-2be3e0a6ec3a")
-		(at 197.6799 -112.1967)
+		(at 237.8892 157.0169)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R21"
 			(at 0 0 0)
@@ -33715,7 +33714,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.2354 -112.819) (xy 198.1244 -112.819) (xy 198.1244 -111.5744) (xy 197.2354 -111.5744)
+					(xy 237.4447 156.3946) (xy 238.3337 156.3946) (xy 238.3337 157.6392) (xy 237.4447 157.6392)
 				)
 			)
 		)
@@ -33724,7 +33723,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "6e5d954a-07b7-4653-87b5-0fedcb876972")
-		(at 110.4565 -77.0112)
+		(at 507.3789 59.4516)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C13"
 			(at 0 0 0)
@@ -34009,7 +34008,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.3422 -77.2398) (xy 110.5708 -77.2398) (xy 110.5708 -76.7826) (xy 110.3422 -76.7826)
+					(xy 507.2646 59.223) (xy 507.4932 59.223) (xy 507.4932 59.6802) (xy 507.2646 59.6802)
 				)
 			)
 		)
@@ -34018,7 +34017,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "6ef6a80b-69fa-4e94-b658-b69c50c8ebfb")
-		(at 180.3091 -78.2103)
+		(at 220.5184 191.0033)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R26"
 			(at 0 0 0)
@@ -34292,7 +34291,7 @@
 			)
 			(polygon
 				(pts
-					(xy 180.017 -78.7564) (xy 180.6012 -78.7564) (xy 180.6012 -77.6642) (xy 180.017 -77.6642)
+					(xy 220.2263 190.4572) (xy 220.8105 190.4572) (xy 220.8105 191.5494) (xy 220.2263 191.5494)
 				)
 			)
 		)
@@ -34301,7 +34300,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-6"
 		(layer "F.Cu")
 		(uuid "6f1419ca-7d65-4ff6-8acd-0b2220a3a808")
-		(at 118.475 8.35)
+		(at 78.83 99.115)
 		(descr "SOT, 6 Pin (JEDEC MO-178 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U32"
@@ -34663,7 +34662,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "6f287373-8825-4a10-8567-48982b0e8671")
-		(at 194.1683 -86.0865)
+		(at 220.7709 244.1148)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R4"
 			(at 0 0 0)
@@ -34957,7 +34956,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -86.7342) (xy 194.7144 -86.7342) (xy 194.7144 -85.4388) (xy 193.6222 -85.4388)
+					(xy 220.2248 243.4671) (xy 221.317 243.4671) (xy 221.317 244.7625) (xy 220.2248 244.7625)
 				)
 			)
 		)
@@ -34966,7 +34965,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "6f3d584e-9f4a-4a3e-86ab-36105fcc59c5")
-		(at 202.7215 -92.2013)
+		(at 229.3241 238)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R14"
 			(at 0 0 0)
@@ -35260,7 +35259,7 @@
 			)
 			(polygon
 				(pts
-					(xy 202.1754 -92.849) (xy 203.2676 -92.849) (xy 203.2676 -91.5536) (xy 202.1754 -91.5536)
+					(xy 228.778 237.3523) (xy 229.8702 237.3523) (xy 229.8702 238.6477) (xy 228.778 238.6477)
 				)
 			)
 		)
@@ -35269,7 +35268,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "6fcb55be-127d-47a4-a0a2-90261e8c654e")
-		(at 193.7365 -108.152)
+		(at 220.3391 222.0493)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C3"
 			(at 0 0 0)
@@ -35554,7 +35553,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -108.3806) (xy 193.8508 -108.3806) (xy 193.8508 -107.9234) (xy 193.6222 -107.9234)
+					(xy 220.2248 221.8207) (xy 220.4534 221.8207) (xy 220.4534 222.2779) (xy 220.2248 222.2779)
 				)
 			)
 		)
@@ -35563,7 +35562,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "701e2e16-0296-428c-8e9c-f420169b20fe")
-		(at 133.4169 11.9796)
+		(at 93.7719 102.7446)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C80"
 			(at 0 0 0)
@@ -35976,7 +35975,7 @@
 			)
 			(polygon
 				(pts
-					(xy 133.3026 11.751) (xy 133.5312 11.751) (xy 133.5312 12.2082) (xy 133.3026 12.2082)
+					(xy 93.6576 102.516) (xy 93.8862 102.516) (xy 93.8862 102.9732) (xy 93.6576 102.9732)
 				)
 			)
 		)
@@ -35985,7 +35984,7 @@
 	(footprint "Converter_DCDC:Converter_DCDC_Silvertel_Ag99xxLP_THT"
 		(layer "F.Cu")
 		(uuid "72fcef89-5749-43f4-a4c5-042af3f8c41d")
-		(at 145.965 -96.975)
+		(at 248.1225 62.665)
 		(descr "Converter, DCDC, Silvertel Ag9900 PoE, 1500VDC isolation, Vin 36V - 75V, 4.9W - 10W output, https://silvertel.com/images/datasheets/Ag9900M-datasheet-ultra-miniature-isolated-Power-over-Ethernet-POE-module.pdf")
 		(tags "DCDC converter IEEE 802.3af")
 		(property "Reference" "J23"
@@ -36336,9 +36335,9 @@
 			)
 			(polygon
 				(pts
-					(xy 149.985 -98.955) (xy 149.985 -90.425) (xy 146.675 -90.425) (xy 146.675 -85.045) (xy 153.785 -85.045)
-					(xy 153.785 -76.345) (xy 150.785 -76.345) (xy 150.785 -82.045) (xy 143.675 -82.045) (xy 143.675 -93.415)
-					(xy 146.985 -93.415) (xy 146.985 -98.955)
+					(xy 252.1425 60.685) (xy 252.1425 69.215) (xy 248.8325 69.215) (xy 248.8325 74.595) (xy 255.9425 74.595)
+					(xy 255.9425 83.295) (xy 252.9425 83.295) (xy 252.9425 77.595) (xy 245.8325 77.595) (xy 245.8325 66.225)
+					(xy 249.1425 66.225) (xy 249.1425 60.685)
 				)
 			)
 		)
@@ -36358,7 +36357,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "73391925-88f1-4b94-a2b8-c8a6fc9475d2")
-		(at 123.2391 6.9971)
+		(at 83.5941 97.7621)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R83"
 			(at 0 0 0)
@@ -36632,7 +36631,7 @@
 			)
 			(polygon
 				(pts
-					(xy 122.947 6.451) (xy 123.5312 6.451) (xy 123.5312 7.5432) (xy 122.947 7.5432)
+					(xy 83.302 97.216) (xy 83.8862 97.216) (xy 83.8862 98.3082) (xy 83.302 98.3082)
 				)
 			)
 		)
@@ -36641,7 +36640,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:D2PAK_SOT404_NEX"
 		(layer "F.Cu")
 		(uuid "737cacd2-c872-43f0-9e0a-1352836ac055")
-		(at 133.6394 -66.229398)
+		(at 346.12 73.174602)
 		(tags "PSMN4R8-100BSEJ ")
 		(property "Reference" "MOSFET3"
 			(at 0 0 0)
@@ -36897,7 +36896,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "75a7e1c2-e3a5-47c3-9a20-a4b27f2beb72")
-		(at 95.4 128.15 180)
+		(at 41.45 193.4625 180)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C69"
 			(at 3 0 0)
@@ -37182,7 +37181,7 @@
 			)
 			(polygon
 				(pts
-					(xy 95.6921 128.5437) (xy 95.1079 128.5437) (xy 95.1079 127.7563) (xy 95.6921 127.7563)
+					(xy 41.7421 193.8562) (xy 41.1579 193.8562) (xy 41.1579 193.0688) (xy 41.7421 193.0688)
 				)
 			)
 		)
@@ -37191,7 +37190,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "75d0ed7c-437c-4be7-aa21-4ee09130323b")
-		(at 93.025 -34.115)
+		(at 53.38 56.65)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R87"
@@ -37378,7 +37377,7 @@
 	(footprint "Converter_DCDC:Converter_DCDC_Silvertel_Ag99xxLP_THT"
 		(layer "F.Cu")
 		(uuid "75f5c7c1-3f06-46da-8567-05fa3bc08711")
-		(at 129.3 -96.975)
+		(at 231.4575 62.665)
 		(descr "Converter, DCDC, Silvertel Ag9900 PoE, 1500VDC isolation, Vin 36V - 75V, 4.9W - 10W output, https://silvertel.com/images/datasheets/Ag9900M-datasheet-ultra-miniature-isolated-Power-over-Ethernet-POE-module.pdf")
 		(tags "DCDC converter IEEE 802.3af")
 		(property "Reference" "J22"
@@ -37729,9 +37728,9 @@
 			)
 			(polygon
 				(pts
-					(xy 133.32 -98.955) (xy 133.32 -90.425) (xy 130.01 -90.425) (xy 130.01 -85.045) (xy 137.12 -85.045)
-					(xy 137.12 -76.345) (xy 134.12 -76.345) (xy 134.12 -82.045) (xy 127.01 -82.045) (xy 127.01 -93.415)
-					(xy 130.32 -93.415) (xy 130.32 -98.955)
+					(xy 235.4775 60.685) (xy 235.4775 69.215) (xy 232.1675 69.215) (xy 232.1675 74.595) (xy 239.2775 74.595)
+					(xy 239.2775 83.295) (xy 236.2775 83.295) (xy 236.2775 77.595) (xy 229.1675 77.595) (xy 229.1675 66.225)
+					(xy 232.4775 66.225) (xy 232.4775 60.685)
 				)
 			)
 		)
@@ -37751,7 +37750,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "76a4e6e2-6ed2-4662-8624-59dac64f1284")
-		(at 93.025 -86.595)
+		(at 408.5 76.6)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R106"
@@ -37938,7 +37937,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR_10p"
 		(layer "F.Cu")
 		(uuid "776f9c6c-cf44-4b2e-bb5f-0ed3165d8975")
-		(at 98.0411 6.751)
+		(at 58.3961 97.516)
 		(tags "GRM1555C1H100FA01D ")
 		(property "Reference" "C94"
 			(at 0 0 0)
@@ -38223,7 +38222,7 @@
 			)
 			(polygon
 				(pts
-					(xy 97.8506 6.5478) (xy 98.2316 6.5478) (xy 98.2316 6.9542) (xy 97.8506 6.9542)
+					(xy 58.2056 97.3128) (xy 58.5866 97.3128) (xy 58.5866 97.7192) (xy 58.2056 97.7192)
 				)
 			)
 		)
@@ -38232,7 +38231,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:PS2811-1_REN"
 		(layer "F.Cu")
 		(uuid "7853b575-05eb-4613-bad2-88c80403569c")
-		(at 173.2907 -88.0832)
+		(at 213.5 181.1304)
 		(tags "PS2811-1-F3-A ")
 		(property "Reference" "U6"
 			(at 0 0 0)
@@ -38782,7 +38781,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "78a134e5-9477-4e22-bfb2-776336a40dfb")
-		(at 93.025 -21.605)
+		(at 53.38 69.16)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R90"
@@ -38969,7 +38968,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "78cb7122-a69a-49f1-9103-d07183483a5c")
-		(at 116.765 -107.445)
+		(at 218.9225 52.195)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R127"
@@ -39156,7 +39155,7 @@
 	(footprint "Connector_PinHeader_1.27mm:PinHeader_2x07_P1.27mm_Vertical"
 		(layer "F.Cu")
 		(uuid "793ced63-d12d-4abf-a131-364dbbe38667")
-		(at 126.7 121.52 180)
+		(at 72.75 186.8325 180)
 		(descr "Through hole straight pin header, 2x07, 1.27mm pitch, double rows")
 		(tags "Through hole pin header THT 2x07 1.27mm double row")
 		(property "Reference" "J17"
@@ -39559,7 +39558,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "7a3d29f3-779e-43c8-b842-4ccfaf98dddf")
-		(at 180.3091 -83.9187)
+		(at 220.5184 185.2949)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R22"
 			(at 0 0 0)
@@ -39833,7 +39832,7 @@
 			)
 			(polygon
 				(pts
-					(xy 180.017 -84.4648) (xy 180.6012 -84.4648) (xy 180.6012 -83.3726) (xy 180.017 -83.3726)
+					(xy 220.2263 184.7488) (xy 220.8105 184.7488) (xy 220.8105 185.841) (xy 220.2263 185.841)
 				)
 			)
 		)
@@ -39842,7 +39841,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "7bd5f216-a607-4975-86ba-5a8d09925d50")
-		(at 107.4 147.25 -90)
+		(at 53.45 212.5625 -90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C62"
 			(at 1.9 0.1 0)
@@ -40127,7 +40126,7 @@
 			)
 			(polygon
 				(pts
-					(xy 107.6286 147.1357) (xy 107.6286 147.3643) (xy 107.1714 147.3643) (xy 107.1714 147.1357)
+					(xy 53.6786 212.4482) (xy 53.6786 212.6768) (xy 53.2214 212.6768) (xy 53.2214 212.4482)
 				)
 			)
 		)
@@ -40136,7 +40135,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "7c0f7dd5-5bd5-4618-b5b7-d2c1e1b651e8")
-		(at 184.1867 -67.0165)
+		(at 405.5479 260.9447)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C35"
 			(at 0 0 0)
@@ -40421,7 +40420,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.8946 -67.4102) (xy 184.4788 -67.4102) (xy 184.4788 -66.6228) (xy 183.8946 -66.6228)
+					(xy 405.2558 260.551) (xy 405.84 260.551) (xy 405.84 261.3384) (xy 405.2558 261.3384)
 				)
 			)
 		)
@@ -40430,7 +40429,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR_91"
 		(layer "F.Cu")
 		(uuid "7c1e863d-7d8c-465d-9ca0-fbc161784e35")
-		(at 98.0411 4.5826)
+		(at 58.3961 95.3476)
 		(tags "GRM1555C1H9R1BA01D ")
 		(property "Reference" "C77"
 			(at 0 0 0)
@@ -40715,7 +40714,7 @@
 			)
 			(polygon
 				(pts
-					(xy 97.8506 4.3794) (xy 98.2316 4.3794) (xy 98.2316 4.7858) (xy 97.8506 4.7858)
+					(xy 58.2056 95.1444) (xy 58.5866 95.1444) (xy 58.5866 95.5508) (xy 58.2056 95.5508)
 				)
 			)
 		)
@@ -40724,7 +40723,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "7c505aaf-5a4e-4e07-8674-c8c49188f681")
-		(at 179.7465 -58.9612)
+		(at 320.9793 270.2808)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C22"
 			(at 0 0 0)
@@ -41009,7 +41008,7 @@
 			)
 			(polygon
 				(pts
-					(xy 179.6322 -59.1898) (xy 179.8608 -59.1898) (xy 179.8608 -58.7326) (xy 179.6322 -58.7326)
+					(xy 320.865 270.0522) (xy 321.0936 270.0522) (xy 321.0936 270.5094) (xy 320.865 270.5094)
 				)
 			)
 		)
@@ -41018,7 +41017,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:BMP581_QFN10"
 		(layer "F.Cu")
 		(uuid "7d546999-43c7-40db-b851-1745ec728bcb")
-		(at 174.8143 -59.031999)
+		(at 437.500001 256.226999)
 		(tags "BMP581 ")
 		(property "Reference" "U19"
 			(at 0 2.159 0)
@@ -41573,7 +41572,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "7ea96dda-6b36-431e-b463-5852e5c7eb06")
-		(at 170.6999 -68.8801)
+		(at 311.9327 260.3619)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R57"
 			(at 0 0 0)
@@ -41878,7 +41877,7 @@
 			)
 			(polygon
 				(pts
-					(xy 170.2554 -69.5024) (xy 171.1444 -69.5024) (xy 171.1444 -68.2578) (xy 170.2554 -68.2578)
+					(xy 311.4882 259.7396) (xy 312.3772 259.7396) (xy 312.3772 260.9842) (xy 311.4882 260.9842)
 				)
 			)
 		)
@@ -41887,7 +41886,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "7f7666cb-32cb-4363-85d7-c3df450fe5c8")
-		(at 135.3499 -9.6669)
+		(at 95.7049 81.0981)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R94"
 			(at 0 0 0)
@@ -42192,7 +42191,7 @@
 			)
 			(polygon
 				(pts
-					(xy 134.9054 -10.2892) (xy 135.7944 -10.2892) (xy 135.7944 -9.0446) (xy 134.9054 -9.0446)
+					(xy 95.2604 80.4758) (xy 96.1494 80.4758) (xy 96.1494 81.7204) (xy 95.2604 81.7204)
 				)
 			)
 		)
@@ -42201,7 +42200,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
 		(layer "F.Cu")
 		(uuid "7f8a53a9-f83e-4c1a-8bb2-d05b31199c60")
-		(at 161.8258 -83.4774)
+		(at 477.3008 79.7176)
 		(tags "CL10A106MA8NRNC ")
 		(property "Reference" "C105"
 			(at 0 0 0)
@@ -42506,7 +42505,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.3766 -83.8266) (xy 162.275 -83.8266) (xy 162.275 -83.1282) (xy 161.3766 -83.1282)
+					(xy 476.8516 79.3684) (xy 477.75 79.3684) (xy 477.75 80.0668) (xy 476.8516 80.0668)
 				)
 			)
 		)
@@ -42515,7 +42514,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:PS2811-1_REN"
 		(layer "F.Cu")
 		(uuid "7f90843b-9e70-41ed-ba93-76a86db27894")
-		(at 173.2907 -111.3712)
+		(at 213.5 157.8424)
 		(tags "PS2811-1-F3-A ")
 		(property "Reference" "U1"
 			(at 0 0 0)
@@ -43065,7 +43064,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "818b0e31-1f3a-42d1-93f1-6a0c703131c9")
-		(at 198.4449 -79.9717)
+		(at 225.0475 250.2296)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R12"
 			(at 0 0 0)
@@ -43359,7 +43358,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.8988 -80.6194) (xy 198.991 -80.6194) (xy 198.991 -79.324) (xy 197.8988 -79.324)
+					(xy 224.5014 249.5819) (xy 225.5936 249.5819) (xy 225.5936 250.8773) (xy 224.5014 250.8773)
 				)
 			)
 		)
@@ -43368,7 +43367,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "81e1b3f6-9045-47d3-aff1-d1972755eca2")
-		(at 104.895 -86.595)
+		(at 207.0525 73.045)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R124"
@@ -43555,7 +43554,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "81e2eaf7-bbae-436b-8979-fba221c5c36b")
-		(at 155.6369 -54.7276)
+		(at 547.5593 140.2798)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C46"
 			(at 0 0 0)
@@ -43851,7 +43850,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -54.9562) (xy 155.7512 -54.9562) (xy 155.7512 -54.499) (xy 155.5226 -54.499)
+					(xy 547.445 140.0512) (xy 547.6736 140.0512) (xy 547.6736 140.5084) (xy 547.445 140.5084)
 				)
 			)
 		)
@@ -43860,7 +43859,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "8394189f-62f4-4dc1-a743-104dd0adf315")
-		(at 120.6955 -74.792)
+		(at 436.1705 88.403)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C102"
 			(at 0 0 0)
@@ -44145,7 +44144,7 @@
 			)
 			(polygon
 				(pts
-					(xy 120.5812 -75.0206) (xy 120.8098 -75.0206) (xy 120.8098 -74.5634) (xy 120.5812 -74.5634)
+					(xy 436.0562 88.1744) (xy 436.2848 88.1744) (xy 436.2848 88.6316) (xy 436.0562 88.6316)
 				)
 			)
 		)
@@ -44154,7 +44153,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "843d4394-5d4f-465f-bc8f-adc05f4ad7ff")
-		(at 117.2825 -72.5728)
+		(at 319.83 175.4872)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C92"
 			(at 0 0 0)
@@ -44439,7 +44438,7 @@
 			)
 			(polygon
 				(pts
-					(xy 117.1682 -72.8014) (xy 117.3968 -72.8014) (xy 117.3968 -72.3442) (xy 117.1682 -72.3442)
+					(xy 319.7157 175.2586) (xy 319.9443 175.2586) (xy 319.9443 175.7158) (xy 319.7157 175.7158)
 				)
 			)
 		)
@@ -44448,7 +44447,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:LSM6"
 		(layer "F.Cu")
 		(uuid "85472ee8-e080-476f-9c44-4fb761353b48")
-		(at 175.72 -63.015)
+		(at 316.9528 266.227)
 		(property "Reference" "U10"
 			(at 0.49 -2.308 0)
 			(layer "F.SilkS")
@@ -44984,7 +44983,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "8554c21d-51ea-44e4-82c7-ba1fbc794bc6")
-		(at 120.6955 -72.5728)
+		(at 326.2136 113.731199)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C106"
 			(at 0 0 0)
@@ -45269,7 +45268,7 @@
 			)
 			(polygon
 				(pts
-					(xy 120.5812 -72.8014) (xy 120.8098 -72.8014) (xy 120.8098 -72.3442) (xy 120.5812 -72.3442)
+					(xy 326.0993 113.502599) (xy 326.3279 113.502599) (xy 326.3279 113.959799) (xy 326.0993 113.959799)
 				)
 			)
 		)
@@ -45278,7 +45277,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "856f676e-315f-409f-b085-6ea181c5fb14")
-		(at 170.6999 -71.8867)
+		(at 311.9327 257.3553)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R52"
 			(at 0 0 0)
@@ -45583,7 +45582,7 @@
 			)
 			(polygon
 				(pts
-					(xy 170.2554 -72.509) (xy 171.1444 -72.509) (xy 171.1444 -71.2644) (xy 170.2554 -71.2644)
+					(xy 311.4882 256.733) (xy 312.3772 256.733) (xy 312.3772 257.9776) (xy 311.4882 257.9776)
 				)
 			)
 		)
@@ -45592,7 +45591,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "85850a00-32eb-4f68-ada1-163767a372fd")
-		(at 93.025 -94.935)
+		(at 408.5 68.26)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R104"
@@ -45779,7 +45778,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR_pF"
 		(layer "F.Cu")
 		(uuid "86c0873d-52f0-4ac1-8d5e-bf2c7933ed66")
-		(at 124.0811 -79.2558)
+		(at 521.0035 57.207)
 		(tags "GRM1555C1H151JA01D ")
 		(property "Reference" "C15"
 			(at 0 0 0)
@@ -46064,7 +46063,7 @@
 			)
 			(polygon
 				(pts
-					(xy 123.8906 -79.459) (xy 124.2716 -79.459) (xy 124.2716 -79.0526) (xy 123.8906 -79.0526)
+					(xy 520.813 57.0038) (xy 521.194 57.0038) (xy 521.194 57.4102) (xy 520.813 57.4102)
 				)
 			)
 		)
@@ -46073,7 +46072,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "88396d3b-a646-4909-9ffc-090d25a4be8a")
-		(at 143.9565 -8.0404)
+		(at 199.4715 333.0646)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C117"
 			(at 0 0 0)
@@ -46488,7 +46487,7 @@
 			)
 			(polygon
 				(pts
-					(xy 143.8422 -8.269) (xy 144.0708 -8.269) (xy 144.0708 -7.8118) (xy 143.8422 -7.8118)
+					(xy 199.3572 332.836) (xy 199.5858 332.836) (xy 199.5858 333.2932) (xy 199.3572 333.2932)
 				)
 			)
 		)
@@ -46497,7 +46496,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "89deb748-da39-4407-bb24-69d439dc5e01")
-		(at 104.572603 -63.439)
+		(at 206.730103 96.201)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M8"
 			(at 0 0 0)
@@ -47139,7 +47138,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "89f6518c-e1f9-4c1d-87e5-52c933345fdc")
-		(at 194.1683 -79.9717)
+		(at 220.7709 250.2296)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R6"
 			(at 0 0 0)
@@ -47433,7 +47432,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -80.6194) (xy 194.7144 -80.6194) (xy 194.7144 -79.324) (xy 193.6222 -79.324)
+					(xy 220.2248 249.5819) (xy 221.317 249.5819) (xy 221.317 250.8773) (xy 220.2248 250.8773)
 				)
 			)
 		)
@@ -47442,7 +47441,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "8a37787b-ba4a-4b79-ad9a-e2b803d71bb3")
-		(at 186.5725 -61.1804)
+		(at 407.9337 266.7808)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C33"
 			(at 0 0 0)
@@ -47727,7 +47726,7 @@
 			)
 			(polygon
 				(pts
-					(xy 186.4582 -61.409) (xy 186.6868 -61.409) (xy 186.6868 -60.9518) (xy 186.4582 -60.9518)
+					(xy 407.8194 266.5522) (xy 408.048 266.5522) (xy 408.048 267.0094) (xy 407.8194 267.0094)
 				)
 			)
 		)
@@ -47736,7 +47735,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "8a590e56-5ee1-43a4-87be-6a876825ee89")
-		(at 183.1595 -54.5228)
+		(at 404.5207 273.4384)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C30"
 			(at 0 0 0)
@@ -48021,7 +48020,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.0452 -54.7514) (xy 183.2738 -54.7514) (xy 183.2738 -54.2942) (xy 183.0452 -54.2942)
+					(xy 404.4064 273.2098) (xy 404.635 273.2098) (xy 404.635 273.667) (xy 404.4064 273.667)
 				)
 			)
 		)
@@ -48030,7 +48029,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "8c32c273-ead5-4255-b8f2-6a56dc4b02f9")
-		(at 110.4565 -79.2304)
+		(at 507.3789 57.2324)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C12"
 			(at 0 0 0)
@@ -48315,7 +48314,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.3422 -79.459) (xy 110.5708 -79.459) (xy 110.5708 -79.0018) (xy 110.3422 -79.0018)
+					(xy 507.2646 57.0038) (xy 507.4932 57.0038) (xy 507.4932 57.461) (xy 507.2646 57.461)
 				)
 			)
 		)
@@ -48324,7 +48323,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "8dcd9ac6-db6a-4547-86b4-70f976eb4e77")
-		(at 120.6955 -77.0112)
+		(at 436.1705 86.1838)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C100"
 			(at 0 0 0)
@@ -48609,7 +48608,7 @@
 			)
 			(polygon
 				(pts
-					(xy 120.5812 -77.2398) (xy 120.8098 -77.2398) (xy 120.8098 -76.7826) (xy 120.5812 -76.7826)
+					(xy 436.0562 85.9552) (xy 436.2848 85.9552) (xy 436.2848 86.4124) (xy 436.0562 86.4124)
 				)
 			)
 		)
@@ -48618,7 +48617,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "8e9b29e2-80ab-4a08-b8e6-8026a16ea00d")
-		(at 179.7465 -52.3036)
+		(at 320.9793 276.9384)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C25"
 			(at 0 0 0)
@@ -48903,7 +48902,7 @@
 			)
 			(polygon
 				(pts
-					(xy 179.6322 -52.5322) (xy 179.8608 -52.5322) (xy 179.8608 -52.075) (xy 179.6322 -52.075)
+					(xy 320.865 276.7098) (xy 321.0936 276.7098) (xy 321.0936 277.167) (xy 320.865 277.167)
 				)
 			)
 		)
@@ -48912,7 +48911,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:LIS3MDLTR"
 		(layer "F.Cu")
 		(uuid "91de1149-3ca2-43b1-9c3c-31c6612ab9ca")
-		(at 180.3 -71.54)
+		(at 401.6612 256.4212)
 		(property "Reference" "U11"
 			(at 0.04657 -1.73221 0)
 			(layer "F.SilkS")
@@ -49431,7 +49430,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "9424687e-bed1-4b80-a31d-926696a7b067")
-		(at 116.765 -99.105)
+		(at 218.9225 60.535)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R129"
@@ -49618,7 +49617,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "949b2159-afcd-49e7-b970-14f0052204ec")
-		(at 95.8 133.55 180)
+		(at 41.85 198.8625 180)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C59"
 			(at 2.7 0 0)
@@ -49903,7 +49902,7 @@
 			)
 			(polygon
 				(pts
-					(xy 95.9143 133.7786) (xy 95.6857 133.7786) (xy 95.6857 133.3214) (xy 95.9143 133.3214)
+					(xy 41.9643 199.0911) (xy 41.7357 199.0911) (xy 41.7357 198.6339) (xy 41.9643 198.6339)
 				)
 			)
 		)
@@ -49912,7 +49911,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "9535b2c6-5655-4adb-818a-e6c24ece5458")
-		(at 170.6999 -59.8603)
+		(at 392.0611 268.1009)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R66"
 			(at 0 0 0)
@@ -50217,7 +50216,7 @@
 			)
 			(polygon
 				(pts
-					(xy 170.2554 -60.4826) (xy 171.1444 -60.4826) (xy 171.1444 -59.238) (xy 170.2554 -59.238)
+					(xy 391.6166 267.4786) (xy 392.5056 267.4786) (xy 392.5056 268.7232) (xy 391.6166 268.7232)
 				)
 			)
 		)
@@ -50226,7 +50225,7 @@
 	(footprint "Package_QFP:LQFP-144_20x20mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "95734865-370a-4327-a26f-8d7a79e6acdc")
-		(at 108.7 134.35)
+		(at 54.75 199.6625)
 		(descr "LQFP, 144 Pin (JEDEC MS-026 variation BFB, 1.40mm body thickness, https://www.jedec.org/document_search?search_api_views_fulltext=MS-026, https://ww1.microchip.com/downloads/en/PackagingSpec/00000049BQ.pdf#page=425)")
 		(tags "LQFP QFP Microchip_144-Lead-Plastic-Low-Profile-Quad-Flatpack-(PL) Microsemi_TQ144")
 		(property "Reference" "U20"
@@ -52079,7 +52078,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "97dab2cd-36f8-4e4c-ac1f-9445d78f98bb")
-		(at 110.4565 -68.1344)
+		(at 502.3789 126.873)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C40"
 			(at 0 0 0)
@@ -52364,7 +52363,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.3422 -68.363) (xy 110.5708 -68.363) (xy 110.5708 -67.9058) (xy 110.3422 -67.9058)
+					(xy 502.2646 126.6444) (xy 502.4932 126.6444) (xy 502.4932 127.1016) (xy 502.2646 127.1016)
 				)
 			)
 		)
@@ -52373,7 +52372,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "97f8da83-1fe9-4a59-8ed0-6d1662327749")
-		(at 93.025 -90.765)
+		(at 408.5 72.43)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R105"
@@ -52560,7 +52559,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "985ef37c-866a-4fb5-a9b8-0d0d1637edf6")
-		(at 170.6999 -65.8735)
+		(at 311.9327 263.3685)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R60"
 			(at 0 0 0)
@@ -52865,7 +52864,7 @@
 			)
 			(polygon
 				(pts
-					(xy 170.2554 -66.4958) (xy 171.1444 -66.4958) (xy 171.1444 -65.2512) (xy 170.2554 -65.2512)
+					(xy 311.4882 262.7462) (xy 312.3772 262.7462) (xy 312.3772 263.9908) (xy 311.4882 263.9908)
 				)
 			)
 		)
@@ -52874,7 +52873,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "9b457c8d-0368-47e5-82fd-a904ed424b9f")
-		(at 113.8695 -72.5728)
+		(at 216.027 87.0672)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C53"
 			(at 0 0 0)
@@ -53159,7 +53158,7 @@
 			)
 			(polygon
 				(pts
-					(xy 113.7552 -72.8014) (xy 113.9838 -72.8014) (xy 113.9838 -72.3442) (xy 113.7552 -72.3442)
+					(xy 215.9127 86.8386) (xy 216.1413 86.8386) (xy 216.1413 87.2958) (xy 215.9127 87.2958)
 				)
 			)
 		)
@@ -53168,7 +53167,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "9bb1356f-5219-4b4b-b231-c19e3111a220")
-		(at 104.895 -107.445)
+		(at 420.37 55.75)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R109"
@@ -53355,7 +53354,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "9bd66106-7205-46a3-9eb2-2404ae516580")
-		(at 155.6369 -72.4812)
+		(at 552.5593 63.9816)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C17"
 			(at 0 0 0)
@@ -53651,7 +53650,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -72.7098) (xy 155.7512 -72.7098) (xy 155.7512 -72.2526) (xy 155.5226 -72.2526)
+					(xy 552.445 63.753) (xy 552.6736 63.753) (xy 552.6736 64.2102) (xy 552.445 64.2102)
 				)
 			)
 		)
@@ -53660,7 +53659,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "9c8685c9-d1f6-495a-ad96-cabf98d22cc3")
-		(at 119.1 145.35)
+		(at 65.15 210.6625)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C64"
 			(at 0 1.3 0)
@@ -53945,7 +53944,7 @@
 			)
 			(polygon
 				(pts
-					(xy 118.9857 145.1214) (xy 119.2143 145.1214) (xy 119.2143 145.5786) (xy 118.9857 145.5786)
+					(xy 65.0357 210.4339) (xy 65.2643 210.4339) (xy 65.2643 210.8911) (xy 65.0357 210.8911)
 				)
 			)
 		)
@@ -53954,7 +53953,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "9e776c0b-e293-44b2-9409-4878acd2d820")
-		(at 117.2825 -65.9152)
+		(at 432.7575 97.2798)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C97"
 			(at 0 0 0)
@@ -54239,7 +54238,7 @@
 			)
 			(polygon
 				(pts
-					(xy 117.1682 -66.1438) (xy 117.3968 -66.1438) (xy 117.3968 -65.6866) (xy 117.1682 -65.6866)
+					(xy 432.6432 97.0512) (xy 432.8718 97.0512) (xy 432.8718 97.5084) (xy 432.6432 97.5084)
 				)
 			)
 		)
@@ -54248,7 +54247,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "9f7da96d-bc36-4318-b85c-27b39fb36605")
-		(at 95.1 141.95 -90)
+		(at 41.15 207.2625 -90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C71"
 			(at 1.6 0.1 0)
@@ -54533,7 +54532,7 @@
 			)
 			(polygon
 				(pts
-					(xy 95.3286 141.8357) (xy 95.3286 142.0643) (xy 94.8714 142.0643) (xy 94.8714 141.8357)
+					(xy 41.3786 207.1482) (xy 41.3786 207.3768) (xy 40.9214 207.3768) (xy 40.9214 207.1482)
 				)
 			)
 		)
@@ -54542,7 +54541,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "a04757ab-9fe0-42ba-a9b6-4e829e51cf43")
-		(at 189.0655 -81.0645)
+		(at 229.2748 188.1491)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R41"
 			(at 0 0 0)
@@ -54816,7 +54815,7 @@
 			)
 			(polygon
 				(pts
-					(xy 188.7734 -81.6106) (xy 189.3576 -81.6106) (xy 189.3576 -80.5184) (xy 188.7734 -80.5184)
+					(xy 228.9827 187.603) (xy 229.5669 187.603) (xy 229.5669 188.6952) (xy 228.9827 188.6952)
 				)
 			)
 		)
@@ -54825,7 +54824,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "a1fb02ee-71f8-49e9-b329-0cfed2ded2b5")
-		(at 95.643801 -49.9182)
+		(at 197.801301 109.7218)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M5"
 			(at 0 0 0)
@@ -55467,7 +55466,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "a3019beb-4070-46c5-9520-1b399dfa3b77")
-		(at 113.8695 -70.3536)
+		(at 216.027 89.2864)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C54"
 			(at 0 0 0)
@@ -55752,7 +55751,7 @@
 			)
 			(polygon
 				(pts
-					(xy 113.7552 -70.5822) (xy 113.9838 -70.5822) (xy 113.9838 -70.125) (xy 113.7552 -70.125)
+					(xy 215.9127 89.0578) (xy 216.1413 89.0578) (xy 216.1413 89.515) (xy 215.9127 89.515)
 				)
 			)
 		)
@@ -55761,7 +55760,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:PS2811-1_REN"
 		(layer "F.Cu")
 		(uuid "a4d73a1f-1135-45ab-8de6-83702dcb05d5")
-		(at 173.2907 -97.3984)
+		(at 213.5 171.8152)
 		(tags "PS2811-1-F3-A ")
 		(property "Reference" "U4"
 			(at 0 0 0)
@@ -56311,7 +56310,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "a589f4dc-969a-411d-893e-74f1fe034d12")
-		(at 155.6369 -70.262)
+		(at 552.5593 66.2008)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C18"
 			(at 0 0 0)
@@ -56607,7 +56606,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -70.4906) (xy 155.7512 -70.4906) (xy 155.7512 -70.0334) (xy 155.5226 -70.0334)
+					(xy 552.445 65.9722) (xy 552.6736 65.9722) (xy 552.6736 66.4294) (xy 552.445 66.4294)
 				)
 			)
 		)
@@ -56616,7 +56615,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:TO252_FDD_ONS"
 		(layer "F.Cu")
 		(uuid "a5ddc610-0310-41ab-b616-fb211419a7d6")
-		(at 155.8799 -107.9549)
+		(at 471.3549 55.2401)
 		(tags "FDD4685 ")
 		(property "Reference" "Q10"
 			(at 0 0 0)
@@ -57176,7 +57175,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR"
 		(layer "F.Cu")
 		(uuid "a65a1716-1f4b-4f40-8d2c-627a9e0bdaa8")
-		(at 124.0811 -74.919)
+		(at 439.5561 88.276)
 		(tags "GRM155R71E473KA88D ")
 		(property "Reference" "C99"
 			(at 0 0 0)
@@ -57461,7 +57460,7 @@
 			)
 			(polygon
 				(pts
-					(xy 123.8906 -75.1222) (xy 124.2716 -75.1222) (xy 124.2716 -74.7158) (xy 123.8906 -74.7158)
+					(xy 439.3656 88.0728) (xy 439.7466 88.0728) (xy 439.7466 88.4792) (xy 439.3656 88.4792)
 				)
 			)
 		)
@@ -57470,13 +57469,13 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "a6d8abe6-f5bd-4c96-a41c-57cc6a1823c9")
-		(at 110.7867 -55.8871)
+		(at 462.58 148.92)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C85"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "26ce9da3-4d7a-48be-9005-0985b1a1deb6")
+			(uuid "45bad5c0-d247-47cc-b077-0f3696913d1b")
 			(effects
 				(font
 					(size 1 1)
@@ -57488,7 +57487,7 @@
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "bf14d8d4-15db-4401-a01e-c7e2cc432aff")
+			(uuid "9fba90a5-48a9-4c3d-ba25-41f47f3095fb")
 			(effects
 				(font
 					(size 1 1)
@@ -57500,7 +57499,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "90e19968-84c5-4bb3-b0ad-93dbbf4472f2")
+			(uuid "49dbe6b7-8158-42a9-835b-3c0280de722e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57511,7 +57510,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d1be9c53-8355-4e4e-a28b-b474bbedc978")
+			(uuid "9a5c5cfc-b244-4285-b813-e3da3c44dcba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -57755,7 +57754,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.4946 -56.2808) (xy 111.0788 -56.2808) (xy 111.0788 -55.4934) (xy 110.4946 -55.4934)
+					(xy 462.2879 148.5263) (xy 462.8721 148.5263) (xy 462.8721 149.3137) (xy 462.2879 149.3137)
 				)
 			)
 		)
@@ -57764,7 +57763,7 @@
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a842e370-089e-4429-9fbb-e331f0e82ee7")
-		(at 179.995 -107.325)
+		(at 220.2043 161.8886)
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D2"
@@ -58066,7 +58065,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "a8c63357-7edc-4319-aec7-7a25716e8ba9")
-		(at 198.4449 -92.2013)
+		(at 225.0475 238)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R8"
 			(at 0 0 0)
@@ -58360,7 +58359,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.8988 -92.849) (xy 198.991 -92.849) (xy 198.991 -91.5536) (xy 197.8988 -91.5536)
+					(xy 224.5014 237.3523) (xy 225.5936 237.3523) (xy 225.5936 238.6477) (xy 224.5014 238.6477)
 				)
 			)
 		)
@@ -58369,7 +58368,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "ad90f597-0a39-4ad3-9960-725fd637011a")
-		(at 197.6799 -100.1703)
+		(at 237.8892 169.0433)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R39"
 			(at 0 0 0)
@@ -58674,7 +58673,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.2354 -100.7926) (xy 198.1244 -100.7926) (xy 198.1244 -99.548) (xy 197.2354 -99.548)
+					(xy 237.4447 168.421) (xy 238.3337 168.421) (xy 238.3337 169.6656) (xy 237.4447 169.6656)
 				)
 			)
 		)
@@ -58683,7 +58682,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "ae59d48d-4343-42e3-873f-af3016aa03d9")
-		(at 96.4 141.95 -90)
+		(at 42.45 207.2625 -90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C73"
 			(at 1.6 0 0)
@@ -58968,7 +58967,7 @@
 			)
 			(polygon
 				(pts
-					(xy 96.6286 141.8357) (xy 96.6286 142.0643) (xy 96.1714 142.0643) (xy 96.1714 141.8357)
+					(xy 42.6786 207.1482) (xy 42.6786 207.3768) (xy 42.2214 207.3768) (xy 42.2214 207.1482)
 				)
 			)
 		)
@@ -58977,7 +58976,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "b09d9b68-de04-4971-9152-4cc6b30f55f5")
-		(at 113.8695 -77.0112)
+		(at 316.417 171.0488)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C51"
 			(at 0 0 0)
@@ -59262,7 +59261,7 @@
 			)
 			(polygon
 				(pts
-					(xy 113.7552 -77.2398) (xy 113.9838 -77.2398) (xy 113.9838 -76.7826) (xy 113.7552 -76.7826)
+					(xy 316.3027 170.8202) (xy 316.5313 170.8202) (xy 316.5313 171.2774) (xy 316.3027 171.2774)
 				)
 			)
 		)
@@ -59271,7 +59270,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "b2329604-da91-4dfd-8375-9ee9bfca2a84")
-		(at 113.8695 -74.792)
+		(at 216.027 84.848)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C52"
 			(at 0 0 0)
@@ -59556,7 +59555,7 @@
 			)
 			(polygon
 				(pts
-					(xy 113.7552 -75.0206) (xy 113.9838 -75.0206) (xy 113.9838 -74.5634) (xy 113.7552 -74.5634)
+					(xy 215.9127 84.6194) (xy 216.1413 84.6194) (xy 216.1413 85.0766) (xy 215.9127 85.0766)
 				)
 			)
 		)
@@ -59565,7 +59564,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:SMASeries_LTF"
 		(layer "F.Cu")
 		(uuid "b29f7c03-9916-45b4-8e37-26dd75370dcb")
-		(at 162.3358 -49.3584)
+		(at 367.8539 136.945599)
 		(tags "SMAJ58A ")
 		(property "Reference" "CR4"
 			(at 0 0 0)
@@ -60159,7 +60158,7 @@
 			)
 			(polygon
 				(pts
-					(xy 159.745 -50.7046) (xy 164.9266 -50.7046) (xy 164.9266 -50.2347) (xy 159.745 -50.2347)
+					(xy 365.2631 135.599399) (xy 370.4447 135.599399) (xy 370.4447 136.069299) (xy 365.2631 136.069299)
 				)
 			)
 		)
@@ -60189,7 +60188,7 @@
 			)
 			(polygon
 				(pts
-					(xy 159.745 -48.4821) (xy 164.9266 -48.4821) (xy 164.9266 -48.0122) (xy 159.745 -48.0122)
+					(xy 365.2631 137.821899) (xy 370.4447 137.821899) (xy 370.4447 138.291799) (xy 365.2631 138.291799)
 				)
 			)
 		)
@@ -60219,7 +60218,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.777 -50.2347) (xy 162.8946 -50.2347) (xy 162.8946 -48.4821) (xy 161.777 -48.4821)
+					(xy 367.2951 136.069299) (xy 368.4127 136.069299) (xy 368.4127 137.821899) (xy 367.2951 137.821899)
 				)
 			)
 		)
@@ -60228,7 +60227,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "b4fcae50-8186-42da-a481-2c0a9c48bf7a")
-		(at 117.2825 -74.792)
+		(at 319.83 173.268)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C91"
 			(at 0 0 0)
@@ -60513,7 +60512,7 @@
 			)
 			(polygon
 				(pts
-					(xy 117.1682 -75.0206) (xy 117.3968 -75.0206) (xy 117.3968 -74.5634) (xy 117.1682 -74.5634)
+					(xy 319.7157 173.0394) (xy 319.9443 173.0394) (xy 319.9443 173.4966) (xy 319.7157 173.4966)
 				)
 			)
 		)
@@ -60522,7 +60521,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "b6ac05cf-9a72-4178-b232-e9befda6c94c")
-		(at 104.895 -111.615)
+		(at 420.37 51.58)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R108"
@@ -60709,7 +60708,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "b6dcefca-6835-4e8a-9f5f-8558d294c5a8")
-		(at 117.2825 -70.3536)
+		(at 319.83 177.7064)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C93"
 			(at 0 0 0)
@@ -60994,7 +60993,7 @@
 			)
 			(polygon
 				(pts
-					(xy 117.1682 -70.5822) (xy 117.3968 -70.5822) (xy 117.3968 -70.125) (xy 117.1682 -70.125)
+					(xy 319.7157 177.4778) (xy 319.9443 177.4778) (xy 319.9443 177.935) (xy 319.7157 177.935)
 				)
 			)
 		)
@@ -61003,7 +61002,7 @@
 	(footprint "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
 		(layer "F.Cu")
 		(uuid "b974f420-9b96-4014-893c-fc957fd090f7")
-		(at 106.84 -21.41)
+		(at 67.195 69.355)
 		(descr "DCDC-Converter, RECOM, RECOM_R-78B-2.0, SIP-3, pitch 2.54mm, package size 11.5x8.5x17.5mm^3, https://www.recom-power.com/pdf/Innoline/R-78Bxx-2.0.pdf")
 		(tags "dc-dc recom buck sip-3 pitch 2.54mm")
 		(property "Reference" "R119"
@@ -61250,7 +61249,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "b9fee02e-ab7d-4d3c-8620-73f4f21b2707")
-		(at 116.765 -103.275)
+		(at 218.9225 56.365)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R128"
@@ -61437,7 +61436,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "bb70d567-e3ca-4898-827b-db7db0f23fa0")
-		(at 193.7365 -105.9328)
+		(at 220.3391 224.2685)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C4"
 			(at 0 0 0)
@@ -61722,7 +61721,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -106.1614) (xy 193.8508 -106.1614) (xy 193.8508 -105.7042) (xy 193.6222 -105.7042)
+					(xy 220.2248 224.0399) (xy 220.4534 224.0399) (xy 220.4534 224.4971) (xy 220.2248 224.4971)
 				)
 			)
 		)
@@ -61731,7 +61730,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "bbec19bd-1a01-4c17-8a4a-c645d3173a24")
-		(at 186.5725 -54.5228)
+		(at 449.258201 260.736198)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C56"
 			(at 0 0 0)
@@ -62016,7 +62015,7 @@
 			)
 			(polygon
 				(pts
-					(xy 186.4582 -54.7514) (xy 186.6868 -54.7514) (xy 186.6868 -54.2942) (xy 186.4582 -54.2942)
+					(xy 449.143901 260.507598) (xy 449.372501 260.507598) (xy 449.372501 260.964798) (xy 449.143901 260.964798)
 				)
 			)
 		)
@@ -62025,7 +62024,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:NEO-M9N"
 		(layer "F.Cu")
 		(uuid "bcbadabe-c634-4446-aa25-61f275757f5a")
-		(at 163.755 -26.845)
+		(at 219.27 314.26)
 		(property "Reference" "GP1"
 			(at 0 -0.5 0)
 			(unlocked yes)
@@ -62330,7 +62329,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR"
 		(layer "F.Cu")
 		(uuid "bd7b5a75-2655-4a2e-a9ec-3a5a794cf171")
-		(at 124.0811 -72.7506)
+		(at 439.5561 90.4444)
 		(tags "GRM155R71E473KA88D ")
 		(property "Reference" "C104"
 			(at 0 0 0)
@@ -62615,7 +62614,7 @@
 			)
 			(polygon
 				(pts
-					(xy 123.8906 -72.9538) (xy 124.2716 -72.9538) (xy 124.2716 -72.5474) (xy 123.8906 -72.5474)
+					(xy 439.3656 90.2412) (xy 439.7466 90.2412) (xy 439.7466 90.6476) (xy 439.3656 90.6476)
 				)
 			)
 		)
@@ -62624,7 +62623,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "bd9257bb-fdb3-41dc-9655-8297fdda7ca2")
-		(at 180.3091 -81.0645)
+		(at 220.5184 188.1491)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R23"
 			(at 0 0 0)
@@ -62898,7 +62897,7 @@
 			)
 			(polygon
 				(pts
-					(xy 180.017 -81.6106) (xy 180.6012 -81.6106) (xy 180.6012 -80.5184) (xy 180.017 -80.5184)
+					(xy 220.2263 187.603) (xy 220.8105 187.603) (xy 220.8105 188.6952) (xy 220.2263 188.6952)
 				)
 			)
 		)
@@ -62907,7 +62906,7 @@
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "be9dc90f-a530-4ba6-9177-fb384dac5e06")
-		(at 179.995 -103.075)
+		(at 220.2043 166.1386)
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D3"
@@ -63209,7 +63208,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "beb8766d-bd58-473a-838c-596235671db1")
-		(at 118.475 3.725)
+		(at 78.83 94.49)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "TP18"
@@ -63599,7 +63598,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "c022c88c-5025-4c32-89aa-053cb5e2ffd1")
-		(at 135.3499 -12.6735)
+		(at 95.7049 78.0915)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R93"
 			(at 0 0 0)
@@ -63904,7 +63903,7 @@
 			)
 			(polygon
 				(pts
-					(xy 134.9054 -13.2958) (xy 135.7944 -13.2958) (xy 135.7944 -12.0512) (xy 134.9054 -12.0512)
+					(xy 95.2604 77.4692) (xy 96.1494 77.4692) (xy 96.1494 78.7138) (xy 95.2604 78.7138)
 				)
 			)
 		)
@@ -63913,7 +63912,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c0f4f0f4-dfeb-49ec-a320-fb7c77f1f8bf")
-		(at 179.7465 -56.742)
+		(at 320.9793 272.5)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C23"
 			(at 0 0 0)
@@ -64198,7 +64197,7 @@
 			)
 			(polygon
 				(pts
-					(xy 179.6322 -56.9706) (xy 179.8608 -56.9706) (xy 179.8608 -56.5134) (xy 179.6322 -56.5134)
+					(xy 320.865 272.2714) (xy 321.0936 272.2714) (xy 321.0936 272.7286) (xy 320.865 272.7286)
 				)
 			)
 		)
@@ -64207,7 +64206,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c216b5dd-bcb6-41e8-b24d-f8f4e2dda3a0")
-		(at 111.5 121.45 90)
+		(at 57.55 186.7625 90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C66"
 			(at 2 0.3 0)
@@ -64492,7 +64491,7 @@
 			)
 			(polygon
 				(pts
-					(xy 111.2714 121.5643) (xy 111.2714 121.3357) (xy 111.7286 121.3357) (xy 111.7286 121.5643)
+					(xy 57.3214 186.8768) (xy 57.3214 186.6482) (xy 57.7786 186.6482) (xy 57.7786 186.8768)
 				)
 			)
 		)
@@ -64501,7 +64500,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "c25d5709-9ee3-4fd4-8005-2f13b8e97e21")
-		(at 155.6369 -63.6044)
+		(at 547.5593 131.403)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C42"
 			(at 0 0 0)
@@ -64797,7 +64796,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -63.833) (xy 155.7512 -63.833) (xy 155.7512 -63.3758) (xy 155.5226 -63.3758)
+					(xy 547.445 131.1744) (xy 547.6736 131.1744) (xy 547.6736 131.6316) (xy 547.445 131.6316)
 				)
 			)
 		)
@@ -64806,7 +64805,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c296187d-e2f0-461c-b15c-b71653cae6ee")
-		(at 193.7365 -99.2752)
+		(at 220.3391 230.9261)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C7"
 			(at 0 0 0)
@@ -65091,7 +65090,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -99.5038) (xy 193.8508 -99.5038) (xy 193.8508 -99.0466) (xy 193.6222 -99.0466)
+					(xy 220.2248 230.6975) (xy 220.4534 230.6975) (xy 220.4534 231.1547) (xy 220.2248 231.1547)
 				)
 			)
 		)
@@ -65100,7 +65099,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c2b74ebf-a036-4f46-9a40-e96b2ec6f540")
-		(at 191.9765 -72.2804)
+		(at 330.625 230.0308)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C118"
 			(at 0 0 0)
@@ -65515,7 +65514,7 @@
 			)
 			(polygon
 				(pts
-					(xy 191.8622 -72.509) (xy 192.0908 -72.509) (xy 192.0908 -72.0518) (xy 191.8622 -72.0518)
+					(xy 330.5107 229.8022) (xy 330.7393 229.8022) (xy 330.7393 230.2594) (xy 330.5107 230.2594)
 				)
 			)
 		)
@@ -65524,7 +65523,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c2d2aacf-ea5d-469e-9371-38ef531323d3")
-		(at 117.2825 -68.1344)
+		(at 432.7575 95.0606)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C96"
 			(at 0 0 0)
@@ -65809,7 +65808,7 @@
 			)
 			(polygon
 				(pts
-					(xy 117.1682 -68.363) (xy 117.3968 -68.363) (xy 117.3968 -67.9058) (xy 117.1682 -67.9058)
+					(xy 432.6432 94.832) (xy 432.8718 94.832) (xy 432.8718 95.2892) (xy 432.6432 95.2892)
 				)
 			)
 		)
@@ -65818,7 +65817,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "c3959dec-4620-4244-94ea-7393f2d12573")
-		(at 123.2391 9.8513)
+		(at 83.5941 100.6163)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R84"
 			(at 0 0 0)
@@ -66092,7 +66091,7 @@
 			)
 			(polygon
 				(pts
-					(xy 122.947 9.3052) (xy 123.5312 9.3052) (xy 123.5312 10.3974) (xy 122.947 10.3974)
+					(xy 83.302 100.0702) (xy 83.8862 100.0702) (xy 83.8862 101.1624) (xy 83.302 101.1624)
 				)
 			)
 		)
@@ -66101,7 +66100,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c545f190-a48d-4270-8796-26f0af230977")
-		(at 132.9955 0.0288)
+		(at 93.3505 90.7938)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C78"
 			(at 0 0 0)
@@ -66386,7 +66385,7 @@
 			)
 			(polygon
 				(pts
-					(xy 132.8812 -0.1998) (xy 133.1098 -0.1998) (xy 133.1098 0.2574) (xy 132.8812 0.2574)
+					(xy 93.2362 90.5652) (xy 93.4648 90.5652) (xy 93.4648 91.0224) (xy 93.2362 91.0224)
 				)
 			)
 		)
@@ -66395,7 +66394,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "c5e51c75-4c91-45db-890a-a94887944912")
-		(at 119.0791 -54.8203)
+		(at 324.5972 131.483699)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R113"
 			(at 0 0 0)
@@ -66669,7 +66668,7 @@
 			)
 			(polygon
 				(pts
-					(xy 118.787 -55.3664) (xy 119.3712 -55.3664) (xy 119.3712 -54.2742) (xy 118.787 -54.2742)
+					(xy 324.3051 130.937599) (xy 324.8893 130.937599) (xy 324.8893 132.029799) (xy 324.3051 132.029799)
 				)
 			)
 		)
@@ -66678,7 +66677,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "c5f46b35-703a-41a6-bed7-e3ce4064b6cf")
-		(at 184.6873 -81.0645)
+		(at 224.8966 188.1491)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R33"
 			(at 0 0 0)
@@ -66952,7 +66951,7 @@
 			)
 			(polygon
 				(pts
-					(xy 184.3952 -81.6106) (xy 184.9794 -81.6106) (xy 184.9794 -80.5184) (xy 184.3952 -80.5184)
+					(xy 224.6045 187.603) (xy 225.1887 187.603) (xy 225.1887 188.6952) (xy 224.6045 188.6952)
 				)
 			)
 		)
@@ -66961,7 +66960,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "c63f105b-c9c7-4971-b268-ee6aa9f45b63")
-		(at 110.7867 -60.9859)
+		(at 501.688105 168.4694)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C82"
 			(at 0 0 0)
@@ -67246,7 +67245,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.4946 -61.3796) (xy 111.0788 -61.3796) (xy 111.0788 -60.5922) (xy 110.4946 -60.5922)
+					(xy 501.396005 168.0757) (xy 501.980205 168.0757) (xy 501.980205 168.8631) (xy 501.396005 168.8631)
 				)
 			)
 		)
@@ -67255,7 +67254,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c6e702f5-e06e-4667-ab5b-9d9e8f8ffdbf")
-		(at 113.8695 -65.9152)
+		(at 326.3501 73.4888)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C87"
 			(at 0 0 0)
@@ -67540,7 +67539,7 @@
 			)
 			(polygon
 				(pts
-					(xy 113.7552 -66.1438) (xy 113.9838 -66.1438) (xy 113.9838 -65.6866) (xy 113.7552 -65.6866)
+					(xy 326.2358 73.2602) (xy 326.4644 73.2602) (xy 326.4644 73.7174) (xy 326.2358 73.7174)
 				)
 			)
 		)
@@ -67549,7 +67548,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "c8452aac-9c04-4cb3-86ac-8920dbdd300a")
-		(at 93.025 -82.425)
+		(at 408.5 80.77)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R107"
@@ -67736,7 +67735,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c8514790-90c2-4dbd-8a7d-3b80c4065a43")
-		(at 106.5 121.45 90)
+		(at 52.55 186.7625 90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C120"
 			(at 1.8935 0.0904 0)
@@ -68021,7 +68020,7 @@
 			)
 			(polygon
 				(pts
-					(xy 106.2714 121.5643) (xy 106.2714 121.3357) (xy 106.7286 121.3357) (xy 106.7286 121.5643)
+					(xy 52.3214 186.8768) (xy 52.3214 186.6482) (xy 52.7786 186.6482) (xy 52.7786 186.8768)
 				)
 			)
 		)
@@ -68030,7 +68029,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "c87c7f6c-2828-45c8-ac74-c519c7b39aea")
-		(at 170.6999 -56.8537)
+		(at 392.0611 271.1075)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R69"
 			(at 0 0 0)
@@ -68335,7 +68334,7 @@
 			)
 			(polygon
 				(pts
-					(xy 170.2554 -57.476) (xy 171.1444 -57.476) (xy 171.1444 -56.2314) (xy 170.2554 -56.2314)
+					(xy 391.6166 270.4852) (xy 392.5056 270.4852) (xy 392.5056 271.7298) (xy 391.6166 271.7298)
 				)
 			)
 		)
@@ -68344,7 +68343,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "c8d80944-9f89-43a6-b125-a6878ebb786b")
-		(at 197.6799 -103.1769)
+		(at 237.8892 166.0367)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R32"
 			(at 0 0 0)
@@ -68649,7 +68648,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.2354 -103.7992) (xy 198.1244 -103.7992) (xy 198.1244 -102.5546) (xy 197.2354 -102.5546)
+					(xy 237.4447 165.4144) (xy 238.3337 165.4144) (xy 238.3337 166.659) (xy 237.4447 166.659)
 				)
 			)
 		)
@@ -68658,7 +68657,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "c8f1dffa-88be-4540-aaab-3c762059dd5d")
-		(at 197.6799 -97.1637)
+		(at 237.8892 172.0499)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R40"
 			(at 0 0 0)
@@ -68963,7 +68962,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.2354 -97.786) (xy 198.1244 -97.786) (xy 198.1244 -96.5414) (xy 197.2354 -96.5414)
+					(xy 237.4447 171.4276) (xy 238.3337 171.4276) (xy 238.3337 172.6722) (xy 237.4447 172.6722)
 				)
 			)
 		)
@@ -68972,7 +68971,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "c91b7a48-42a7-4537-8807-18296b625c37")
-		(at 113.8695 -79.2304)
+		(at 316.417 168.8296)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C50"
 			(at 0 0 0)
@@ -69257,7 +69256,7 @@
 			)
 			(polygon
 				(pts
-					(xy 113.7552 -79.459) (xy 113.9838 -79.459) (xy 113.9838 -79.0018) (xy 113.7552 -79.0018)
+					(xy 316.3027 168.601) (xy 316.5313 168.601) (xy 316.5313 169.0582) (xy 316.3027 169.0582)
 				)
 			)
 		)
@@ -69266,7 +69265,7 @@
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c992c0a8-8bac-4a4f-b9a4-855912dffbda")
-		(at 179.995 -94.575)
+		(at 220.2043 174.6386)
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D5"
@@ -69568,7 +69567,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "ca8a5ae2-53e2-4d10-b3ce-7c014484bbf5")
-		(at 193.7365 -101.4944)
+		(at 220.3391 228.7069)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C6"
 			(at 0 0 0)
@@ -69853,7 +69852,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -101.723) (xy 193.8508 -101.723) (xy 193.8508 -101.2658) (xy 193.6222 -101.2658)
+					(xy 220.2248 228.4783) (xy 220.4534 228.4783) (xy 220.4534 228.9355) (xy 220.2248 228.9355)
 				)
 			)
 		)
@@ -69862,7 +69861,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "cc84eaeb-e053-48de-8959-447314e27e94")
-		(at 104.895 -82.425)
+		(at 207.0525 77.215)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R125"
@@ -70049,7 +70048,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "cc8cc00b-357f-46e9-92e5-c298bc72897f")
-		(at 114.8601 -55.8871)
+		(at 217.0176 103.7529)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C114"
 			(at 0 0 0)
@@ -70334,7 +70333,7 @@
 			)
 			(polygon
 				(pts
-					(xy 114.568 -56.2808) (xy 115.1522 -56.2808) (xy 115.1522 -55.4934) (xy 114.568 -55.4934)
+					(xy 216.7255 103.3592) (xy 217.3097 103.3592) (xy 217.3097 104.1466) (xy 216.7255 104.1466)
 				)
 			)
 		)
@@ -70343,7 +70342,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "cd0e671c-fe71-452f-a947-cbd2833a84a6")
-		(at 114.8601 -53.3377)
+		(at 217.0176 106.3023)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C115"
 			(at 0 0 0)
@@ -70628,7 +70627,7 @@
 			)
 			(polygon
 				(pts
-					(xy 114.568 -53.7314) (xy 115.1522 -53.7314) (xy 115.1522 -52.944) (xy 114.568 -52.944)
+					(xy 216.7255 105.9086) (xy 217.3097 105.9086) (xy 217.3097 106.696) (xy 216.7255 106.696)
 				)
 			)
 		)
@@ -70637,7 +70636,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "cd1aeb5c-05a3-46e4-a4d5-a6a6946a6acf")
-		(at 189.0655 -86.7729)
+		(at 229.2748 182.4407)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R35"
 			(at 0 0 0)
@@ -70911,7 +70910,7 @@
 			)
 			(polygon
 				(pts
-					(xy 188.7734 -87.319) (xy 189.3576 -87.319) (xy 189.3576 -86.2268) (xy 188.7734 -86.2268)
+					(xy 228.9827 181.8946) (xy 229.5669 181.8946) (xy 229.5669 182.9868) (xy 228.9827 182.9868)
 				)
 			)
 		)
@@ -70920,7 +70919,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "cd2f9ac6-316a-4dc0-9905-51cd77063b46")
-		(at 113.8695 -68.1344)
+		(at 326.3501 71.2696)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C86"
 			(at 0 0 0)
@@ -71205,7 +71204,7 @@
 			)
 			(polygon
 				(pts
-					(xy 113.7552 -68.363) (xy 113.9838 -68.363) (xy 113.9838 -67.9058) (xy 113.7552 -67.9058)
+					(xy 326.2358 71.041) (xy 326.4644 71.041) (xy 326.4644 71.4982) (xy 326.2358 71.4982)
 				)
 			)
 		)
@@ -71214,7 +71213,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "cd3ad49a-5430-453e-9552-04ab440eaa1a")
-		(at 93.025 -0.755)
+		(at 53.38 90.01)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "RN1"
@@ -71409,7 +71408,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "cd990dd1-8f06-4106-b50d-63d6e698552e")
-		(at 114.8601 -58.4365)
+		(at 217.0176 101.2035)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C113"
 			(at 0 0 0)
@@ -71694,7 +71693,7 @@
 			)
 			(polygon
 				(pts
-					(xy 114.568 -58.8302) (xy 115.1522 -58.8302) (xy 115.1522 -58.0428) (xy 114.568 -58.0428)
+					(xy 216.7255 100.8098) (xy 217.3097 100.8098) (xy 217.3097 101.5972) (xy 216.7255 101.5972)
 				)
 			)
 		)
@@ -71703,7 +71702,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_CL_05_SAM"
 		(layer "F.Cu")
 		(uuid "ce2b3cee-3569-45de-876e-0cc6bdb0d901")
-		(at 155.6369 -61.3852)
+		(at 547.5593 133.6222)
 		(tags "CL05A226MQ5N6J8 ")
 		(property "Reference" "C43"
 			(at 0 0 0)
@@ -71999,7 +71998,7 @@
 			)
 			(polygon
 				(pts
-					(xy 155.5226 -61.6138) (xy 155.7512 -61.6138) (xy 155.7512 -61.1566) (xy 155.5226 -61.1566)
+					(xy 547.445 133.3936) (xy 547.6736 133.3936) (xy 547.6736 133.8508) (xy 547.445 133.8508)
 				)
 			)
 		)
@@ -72008,7 +72007,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "ceafab8b-455c-4dbc-82f0-e2afd82dd753")
-		(at 122.3 132.75 -90)
+		(at 68.35 198.0625 -90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C116"
 			(at -0.3 -1.5 0)
@@ -72293,7 +72292,7 @@
 			)
 			(polygon
 				(pts
-					(xy 122.5286 132.6357) (xy 122.5286 132.8643) (xy 122.0714 132.8643) (xy 122.0714 132.6357)
+					(xy 68.5786 197.9482) (xy 68.5786 198.1768) (xy 68.1214 198.1768) (xy 68.1214 197.9482)
 				)
 			)
 		)
@@ -72302,7 +72301,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "ceccaf7f-d61f-4d0c-bb84-6c8f537bc051")
-		(at 191.9765 -70.0612)
+		(at 330.625 232.25)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C119"
 			(at 0 0 0)
@@ -72717,7 +72716,7 @@
 			)
 			(polygon
 				(pts
-					(xy 191.8622 -70.2898) (xy 192.0908 -70.2898) (xy 192.0908 -69.8326) (xy 191.8622 -69.8326)
+					(xy 330.5107 232.0214) (xy 330.7393 232.0214) (xy 330.7393 232.4786) (xy 330.5107 232.4786)
 				)
 			)
 		)
@@ -72726,7 +72725,7 @@
 	(footprint "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 		(layer "F.Cu")
 		(uuid "d0cb31b0-8430-44eb-b1b3-4eb181d3131c")
-		(at 162.09 -72.515)
+		(at 364.6375 175.545)
 		(descr "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)")
 		(tags "TSSOP SO JEDEC-MO-153-AB Texas_PW0016A Microchip-ST Toshiba-TSSOP16-P-0044-0.65A NXP-SOT403-1 Infineon-P-TSSOP-16-800")
 		(property "Reference" "U16"
@@ -73150,7 +73149,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RGE0024F"
 		(layer "F.Cu")
 		(uuid "d113d1f4-1f3f-430e-a1fa-894d3ee53c37")
-		(at 162.894999 -105.225003)
+		(at 265.052499 54.414997)
 		(tags "DRV8701ERGER ")
 		(property "Reference" "U18"
 			(at 0 0 0)
@@ -73685,13 +73684,13 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "d4333a84-37ad-4ee0-b677-1477fb34958e")
-		(at 110.7867 -58.4365)
+		(at 462.58 146.3706)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C84"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "68de63a7-f1ce-4eac-8d64-a219e1c5cc46")
+			(uuid "a985918f-351e-4e70-9eb4-59c1548a5612")
 			(effects
 				(font
 					(size 1 1)
@@ -73703,7 +73702,7 @@
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "987f2df2-355c-4727-8740-80b9363ec5cc")
+			(uuid "a1b77e0d-6258-476b-98be-3e1794b5e6e5")
 			(effects
 				(font
 					(size 1 1)
@@ -73715,7 +73714,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b1eaae87-3e66-4d50-8964-b57dcd31d9dc")
+			(uuid "8317f7cc-87a6-40f2-bc23-94a02a04b98d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73726,7 +73725,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91c442fe-af7a-4fce-b5cf-3218658922d3")
+			(uuid "c71b86f3-3140-4853-aa2b-678947078800")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -73970,7 +73969,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.4946 -58.8302) (xy 111.0788 -58.8302) (xy 111.0788 -58.0428) (xy 110.4946 -58.0428)
+					(xy 462.2879 145.9769) (xy 462.8721 145.9769) (xy 462.8721 146.7643) (xy 462.2879 146.7643)
 				)
 			)
 		)
@@ -73979,7 +73978,7 @@
 	(footprint "Package_SO:TSSOP-16_4.4x5mm_P0.65mm"
 		(layer "F.Cu")
 		(uuid "d48733e0-e5cc-4c3e-bf07-dcf233f58282")
-		(at 162.09 -65.925)
+		(at 364.6375 182.135)
 		(descr "TSSOP, 16 Pin (https://www.jedec.org/document_search?search_api_views_fulltext=MO-153)")
 		(tags "TSSOP SO JEDEC-MO-153-AB Texas_PW0016A Microchip-ST Toshiba-TSSOP16-P-0044-0.65A NXP-SOT403-1 Infineon-P-TSSOP-16-800")
 		(property "Reference" "U28"
@@ -74403,7 +74402,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "d6515450-1f76-4556-a87e-be57fea82e2d")
-		(at 189.0655 -83.9187)
+		(at 229.2748 185.2949)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R36"
 			(at 0 0 0)
@@ -74677,7 +74676,7 @@
 			)
 			(polygon
 				(pts
-					(xy 188.7734 -84.4648) (xy 189.3576 -84.4648) (xy 189.3576 -83.3726) (xy 188.7734 -83.3726)
+					(xy 228.9827 184.7488) (xy 229.5669 184.7488) (xy 229.5669 185.841) (xy 228.9827 185.841)
 				)
 			)
 		)
@@ -74686,7 +74685,7 @@
 	(footprint "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
 		(layer "F.Cu")
 		(uuid "d81c1d5d-0e20-47d5-a0f5-002eb7b87f88")
-		(at 123.885 -62.92)
+		(at 326.4325 185.14)
 		(descr "DFN, 8 Pin (http://ww1.microchip.com/downloads/en/DeviceDoc/8L_DFN_2x3x0_9_MC_C04-123C.pdf)")
 		(tags "DFN NoLead")
 		(property "Reference" "U17"
@@ -75067,7 +75066,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "d8917729-74fd-4e36-a85e-89a4d2b901ed")
-		(at 93.025 -99.105)
+		(at 408.5 64.09)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R103"
@@ -75254,7 +75253,7 @@
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d9158c08-02e1-402a-a8c0-048b534b41e6")
-		(at 179.995 -111.575)
+		(at 220.2043 157.6386)
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, length*diameter=5.2*2.7mm^2, https://www.diodes.com/assets/Package-Files/DO-41-Plastic.pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D1"
@@ -75556,7 +75555,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:DNK8"
 		(layer "F.Cu")
 		(uuid "d9e206ec-010d-49ce-bb7b-7946bf1a1e28")
-		(at 95.643801 -63.439)
+		(at 197.801301 96.201)
 		(tags "CSD18532Q5B ")
 		(property "Reference" "M3"
 			(at 0 0 0)
@@ -76198,7 +76197,7 @@
 	(footprint "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
 		(layer "F.Cu")
 		(uuid "db441de7-46e3-44c9-b19f-4c1d71201e66")
-		(at 104.795 6.575)
+		(at 65.15 97.34)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW2"
@@ -76552,7 +76551,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "dbb4ea33-492d-4fde-88ab-3a299d6a97f8")
-		(at 114.8601 -60.9859)
+		(at 217.0176 98.6541)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C112"
 			(at 0 0 0)
@@ -76837,7 +76836,7 @@
 			)
 			(polygon
 				(pts
-					(xy 114.568 -61.3796) (xy 115.1522 -61.3796) (xy 115.1522 -60.5922) (xy 114.568 -60.5922)
+					(xy 216.7255 98.2604) (xy 217.3097 98.2604) (xy 217.3097 99.0478) (xy 216.7255 99.0478)
 				)
 			)
 		)
@@ -76846,7 +76845,7 @@
 	(footprint "Button_Switch_THT:SW_PUSH_6mm_H4.3mm"
 		(layer "F.Cu")
 		(uuid "dbd3c98a-c157-4f91-9ea5-9ff167d547a0")
-		(at 104.795 -1.975)
+		(at 65.15 88.79)
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW1"
@@ -77200,7 +77199,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:G-155_MUR_91"
 		(layer "F.Cu")
 		(uuid "dd842178-3605-4c8b-be97-ef79c9398269")
-		(at 98.0411 2.4142)
+		(at 58.3961 93.1792)
 		(tags "GRM1555C1H9R1BA01D ")
 		(property "Reference" "C76"
 			(at 0 0 0)
@@ -77485,7 +77484,7 @@
 			)
 			(polygon
 				(pts
-					(xy 97.8506 2.211) (xy 98.2316 2.211) (xy 98.2316 2.6174) (xy 97.8506 2.6174)
+					(xy 58.2056 92.976) (xy 58.5866 92.976) (xy 58.5866 93.3824) (xy 58.2056 93.3824)
 				)
 			)
 		)
@@ -77494,7 +77493,7 @@
 	(footprint "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
 		(layer "F.Cu")
 		(uuid "def428eb-be59-4a43-a3be-c3c62b52b07b")
-		(at 106.84 -11.275)
+		(at 67.195 79.49)
 		(descr "DCDC-Converter, RECOM, RECOM_R-78B-2.0, SIP-3, pitch 2.54mm, package size 11.5x8.5x17.5mm^3, https://www.recom-power.com/pdf/Innoline/R-78Bxx-2.0.pdf")
 		(tags "dc-dc recom buck sip-3 pitch 2.54mm")
 		(property "Reference" "R132"
@@ -77741,7 +77740,7 @@
 	(footprint "Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.7x1.4mm"
 		(layer "F.Cu")
 		(uuid "e18bf89f-ed54-47f5-9036-e991062bc370")
-		(at 123.885 -55.59)
+		(at 326.4325 192.47)
 		(descr "DFN, 8 Pin (http://ww1.microchip.com/downloads/en/DeviceDoc/8L_DFN_2x3x0_9_MC_C04-123C.pdf)")
 		(tags "DFN NoLead")
 		(property "Reference" "U31"
@@ -78122,7 +78121,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "e39d38c5-121b-4626-8f82-36e916495330")
-		(at 132.9955 2.248)
+		(at 93.3505 93.013)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C79"
 			(at 0 0 0)
@@ -78537,7 +78536,7 @@
 			)
 			(polygon
 				(pts
-					(xy 132.8812 2.0194) (xy 133.1098 2.0194) (xy 133.1098 2.4766) (xy 132.8812 2.4766)
+					(xy 93.2362 92.7844) (xy 93.4648 92.7844) (xy 93.4648 93.2416) (xy 93.2362 93.2416)
 				)
 			)
 		)
@@ -78546,7 +78545,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "e3e5bdbf-b670-4ead-ad14-31271612ab69")
-		(at 179.7465 -54.5228)
+		(at 320.9793 274.7192)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C24"
 			(at 0 0 0)
@@ -78831,7 +78830,7 @@
 			)
 			(polygon
 				(pts
-					(xy 179.6322 -54.7514) (xy 179.8608 -54.7514) (xy 179.8608 -54.2942) (xy 179.6322 -54.2942)
+					(xy 320.865 274.4906) (xy 321.0936 274.4906) (xy 321.0936 274.9478) (xy 320.865 274.9478)
 				)
 			)
 		)
@@ -78840,7 +78839,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "e56b85cd-a768-4221-9b9f-14982c2f1433")
-		(at 183.1595 -52.3036)
+		(at 404.5207 275.6576)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C31"
 			(at 0 0 0)
@@ -79125,7 +79124,7 @@
 			)
 			(polygon
 				(pts
-					(xy 183.0452 -52.5322) (xy 183.2738 -52.5322) (xy 183.2738 -52.075) (xy 183.0452 -52.075)
+					(xy 404.4064 275.429) (xy 404.635 275.429) (xy 404.635 275.8862) (xy 404.4064 275.8862)
 				)
 			)
 		)
@@ -79134,7 +79133,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "e6577db9-b406-47d3-a33a-ba9a7c01054d")
-		(at 202.7215 -89.1439)
+		(at 229.3241 241.0574)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R15"
 			(at 0 0 0)
@@ -79428,7 +79427,7 @@
 			)
 			(polygon
 				(pts
-					(xy 202.1754 -89.7916) (xy 203.2676 -89.7916) (xy 203.2676 -88.4962) (xy 202.1754 -88.4962)
+					(xy 228.778 240.4097) (xy 229.8702 240.4097) (xy 229.8702 241.7051) (xy 228.778 241.7051)
 				)
 			)
 		)
@@ -79437,7 +79436,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "e65ff894-9c5d-4478-bae0-6045cf72b0af")
-		(at 93.025 -25.775)
+		(at 53.38 64.99)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R89"
@@ -79624,7 +79623,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:D2PAK_SOT404_NEX"
 		(layer "F.Cu")
 		(uuid "e7fdf7f2-c9d7-47c4-a75b-066fbf98e585")
-		(at 147.0219 -66.229398)
+		(at 352.54 120.074601)
 		(tags "PSMN4R8-100BSEJ ")
 		(property "Reference" "MOSFET4"
 			(at 0 0 0)
@@ -79880,7 +79879,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "e82e6c21-df23-4b05-80b2-a4c56d82441a")
-		(at 193.7365 -97.056)
+		(at 220.3391 233.1453)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C8"
 			(at 0 0 0)
@@ -80165,7 +80164,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -97.2846) (xy 193.8508 -97.2846) (xy 193.8508 -96.8274) (xy 193.6222 -96.8274)
+					(xy 220.2248 232.9167) (xy 220.4534 232.9167) (xy 220.4534 233.3739) (xy 220.2248 233.3739)
 				)
 			)
 		)
@@ -80174,7 +80173,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "e8c2ab3a-e9e7-46e7-84b9-65d36155fafd")
-		(at 100.9 147.2707 -90)
+		(at 46.95 212.5832 -90)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C61"
 			(at 2 0.1 0)
@@ -80459,7 +80458,7 @@
 			)
 			(polygon
 				(pts
-					(xy 101.1286 147.1564) (xy 101.1286 147.385) (xy 100.6714 147.385) (xy 100.6714 147.1564)
+					(xy 47.1786 212.4689) (xy 47.1786 212.6975) (xy 46.7214 212.6975) (xy 46.7214 212.4689)
 				)
 			)
 		)
@@ -80468,7 +80467,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:TO252_FDD_ONS"
 		(layer "F.Cu")
 		(uuid "ec731c7c-c2fb-48f1-88ef-1ad43474ba07")
-		(at 139.0971 -107.9549)
+		(at 454.5721 55.2401)
 		(tags "FDD4685 ")
 		(property "Reference" "Q8"
 			(at 0 0 0)
@@ -81028,7 +81027,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "ed7032bd-0872-4dce-88dc-e1863eb83c00")
-		(at 117.2825 -79.2304)
+		(at 329.7631 60.1736)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C88"
 			(at 0 0 0)
@@ -81313,7 +81312,7 @@
 			)
 			(polygon
 				(pts
-					(xy 117.1682 -79.459) (xy 117.3968 -79.459) (xy 117.3968 -79.0018) (xy 117.1682 -79.0018)
+					(xy 329.6488 59.945) (xy 329.8774 59.945) (xy 329.8774 60.4022) (xy 329.6488 60.4022)
 				)
 			)
 		)
@@ -81322,7 +81321,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "ee51b062-2da4-4630-8f08-44fcbd083c08")
-		(at 116.765 -90.765)
+		(at 218.9225 68.875)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R131"
@@ -81509,7 +81508,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_RC0805_YAG"
 		(layer "F.Cu")
 		(uuid "efbf61fe-9f96-4e64-b7bc-263869c36720")
-		(at 135.3499 -15.6801)
+		(at 95.7049 75.0849)
 		(tags "RC0805FR-074K7L ")
 		(property "Reference" "R92"
 			(at 0 0 0)
@@ -81814,7 +81813,7 @@
 			)
 			(polygon
 				(pts
-					(xy 134.9054 -16.3024) (xy 135.7944 -16.3024) (xy 135.7944 -15.0578) (xy 134.9054 -15.0578)
+					(xy 95.2604 74.4626) (xy 96.1494 74.4626) (xy 96.1494 75.7072) (xy 95.2604 75.7072)
 				)
 			)
 		)
@@ -81823,7 +81822,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "f0c5c1cc-de2c-4f83-b0b3-811233789bed")
-		(at 194.1683 -83.0291)
+		(at 220.7709 247.1722)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R5"
 			(at 0 0 0)
@@ -82117,7 +82116,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -83.6768) (xy 194.7144 -83.6768) (xy 194.7144 -82.3814) (xy 193.6222 -82.3814)
+					(xy 220.2248 246.5245) (xy 221.317 246.5245) (xy 221.317 247.8199) (xy 220.2248 247.8199)
 				)
 			)
 		)
@@ -82126,7 +82125,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 		(layer "F.Cu")
 		(uuid "f15dcedf-f195-470e-a7db-48fe612098d8")
-		(at 119.0791 -60.5287)
+		(at 509.980505 168.9266)
 		(tags "RC0805FR-0710KL ")
 		(property "Reference" "R54"
 			(at 0 0 0)
@@ -82400,7 +82399,7 @@
 			)
 			(polygon
 				(pts
-					(xy 118.787 -61.0748) (xy 119.3712 -61.0748) (xy 119.3712 -59.9826) (xy 118.787 -59.9826)
+					(xy 509.688405 168.3805) (xy 510.272605 168.3805) (xy 510.272605 169.4727) (xy 509.688405 169.4727)
 				)
 			)
 		)
@@ -82409,7 +82408,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "f23bce0f-a25f-434b-8879-2976903a62ae")
-		(at 198.4449 -76.9143)
+		(at 225.0475 253.287)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R13"
 			(at 0 0 0)
@@ -82703,7 +82702,7 @@
 			)
 			(polygon
 				(pts
-					(xy 197.8988 -77.562) (xy 198.991 -77.562) (xy 198.991 -76.2666) (xy 197.8988 -76.2666)
+					(xy 224.5014 252.6393) (xy 225.5936 252.6393) (xy 225.5936 253.9347) (xy 224.5014 253.9347)
 				)
 			)
 		)
@@ -82712,7 +82711,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "f2517443-c9be-4eca-b95b-0953b2ad5f00")
-		(at 118.475 -0.9)
+		(at 78.83 89.865)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "TP17"
@@ -83102,7 +83101,7 @@
 	(footprint "Resistor_THT:R_Array_SIP4"
 		(layer "F.Cu")
 		(uuid "f5f289d5-3fcc-4482-9f5d-b8aa68d00b34")
-		(at 104.895 -99.105)
+		(at 207.0525 60.535)
 		(descr "4-pin Resistor SIP pack")
 		(tags "R")
 		(property "Reference" "R121"
@@ -83289,7 +83288,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:SMASeries_LTF"
 		(layer "F.Cu")
 		(uuid "f6037946-3299-495f-b8d0-9f54f21fc87a")
-		(at 162.3358 -53.8128)
+		(at 374.8164 85.5912)
 		(tags "SMAJ58A ")
 		(property "Reference" "CR3"
 			(at 0 0 0)
@@ -83883,7 +83882,7 @@
 			)
 			(polygon
 				(pts
-					(xy 159.745 -55.159) (xy 164.9266 -55.159) (xy 164.9266 -54.6891) (xy 159.745 -54.6891)
+					(xy 372.2256 84.245) (xy 377.4072 84.245) (xy 377.4072 84.7149) (xy 372.2256 84.7149)
 				)
 			)
 		)
@@ -83913,7 +83912,7 @@
 			)
 			(polygon
 				(pts
-					(xy 159.745 -52.9365) (xy 164.9266 -52.9365) (xy 164.9266 -52.4666) (xy 159.745 -52.4666)
+					(xy 372.2256 86.4675) (xy 377.4072 86.4675) (xy 377.4072 86.9374) (xy 372.2256 86.9374)
 				)
 			)
 		)
@@ -83943,7 +83942,7 @@
 			)
 			(polygon
 				(pts
-					(xy 161.777 -54.6891) (xy 162.8946 -54.6891) (xy 162.8946 -52.9365) (xy 161.777 -52.9365)
+					(xy 374.2576 84.7149) (xy 375.3752 84.7149) (xy 375.3752 86.4675) (xy 374.2576 86.4675)
 				)
 			)
 		)
@@ -83952,7 +83951,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "f6a2be0a-25c3-4e2b-a490-910fc8bc28e1")
-		(at 179.7465 -61.1804)
+		(at 320.9793 268.0616)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C21"
 			(at 0 0 0)
@@ -84237,7 +84236,7 @@
 			)
 			(polygon
 				(pts
-					(xy 179.6322 -61.409) (xy 179.8608 -61.409) (xy 179.8608 -60.9518) (xy 179.6322 -60.9518)
+					(xy 320.865 267.833) (xy 321.0936 267.833) (xy 321.0936 268.2902) (xy 320.865 268.2902)
 				)
 			)
 		)
@@ -84246,7 +84245,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM15_MUR"
 		(layer "F.Cu")
 		(uuid "fa0af82d-639b-416b-bbe3-557538a95da9")
-		(at 193.7365 -110.3712)
+		(at 220.3391 219.8301)
 		(tags "GCM155R71H104KE02D ")
 		(property "Reference" "C2"
 			(at 0 0 0)
@@ -84531,7 +84530,7 @@
 			)
 			(polygon
 				(pts
-					(xy 193.6222 -110.5998) (xy 193.8508 -110.5998) (xy 193.8508 -110.1426) (xy 193.6222 -110.1426)
+					(xy 220.2248 219.6015) (xy 220.4534 219.6015) (xy 220.4534 220.0587) (xy 220.2248 220.0587)
 				)
 			)
 		)
@@ -84540,7 +84539,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:CAP_GCM188_MUR"
 		(layer "F.Cu")
 		(uuid "fd4b1798-4e01-4917-bfcf-5d4e3b2e69f0")
-		(at 110.7867 -63.5353)
+		(at 501.688105 165.92)
 		(tags "GCM188R71E105KA64D ")
 		(property "Reference" "C81"
 			(at 0 0 0)
@@ -84825,7 +84824,7 @@
 			)
 			(polygon
 				(pts
-					(xy 110.4946 -63.929) (xy 111.0788 -63.929) (xy 111.0788 -63.1416) (xy 110.4946 -63.1416)
+					(xy 501.396005 165.5263) (xy 501.980205 165.5263) (xy 501.980205 166.3137) (xy 501.396005 166.3137)
 				)
 			)
 		)
@@ -84834,7 +84833,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RGE0024F"
 		(layer "F.Cu")
 		(uuid "fd94ecbd-e2ab-4b56-b67f-34dc611675c5")
-		(at 162.894999 -110.875001)
+		(at 265.052499 48.764999)
 		(tags "DRV8701ERGER ")
 		(property "Reference" "U15"
 			(at 0 0 0)
@@ -85369,7 +85368,7 @@
 	(footprint "FlightComputerBoardV1_Footprints:RES_CRCW_0805"
 		(layer "F.Cu")
 		(uuid "fec524f0-25c7-450e-8499-ff8c2d5451d5")
-		(at 202.7215 -79.9717)
+		(at 229.3241 250.2296)
 		(tags "CRCW08051K00FKEA ")
 		(property "Reference" "R18"
 			(at 0 0 0)
@@ -85663,15 +85662,203 @@
 			)
 			(polygon
 				(pts
-					(xy 202.1754 -80.6194) (xy 203.2676 -80.6194) (xy 203.2676 -79.324) (xy 202.1754 -79.324)
+					(xy 228.778 249.5819) (xy 229.8702 249.5819) (xy 229.8702 250.8773) (xy 228.778 250.8773)
 				)
 			)
 		)
 		(embedded_fonts no)
 	)
 	(gr_rect
-		(start 81.6 107.85)
-		(end 137.2 165.35)
+		(start 45 35.5)
+		(end 110 108)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "afaa7434-e1f6-4107-98c0-004f042fdee4")
+	)
+	(gr_rect
+		(start 183 33)
+		(end 276.5 116)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "2e25552e-6053-4212-97e1-038593191657")
+	)
+	(gr_rect
+		(start 190 287.25)
+		(end 246.5 339)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(net "unconnected-(GP1-TX{slash}MISO-Pad6)")
+		(uuid "c51e00f4-03f7-48eb-bf45-253140df00e5")
+	)
+	(gr_rect
+		(start 201.3598 207.9877)
+		(end 249.8598 256.4877)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "878af8cc-69dc-4b26-ab65-44ec1df6de82")
+	)
+	(gr_rect
+		(start 201.3643 144.1386)
+		(end 249.3643 193.6386)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "36db55a8-c59a-4d8d-bace-85e2b86a53d9")
+	)
+	(gr_rect
+		(start 298.7028 250.487)
+		(end 338.9528 278.987)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "99cd6f27-e17a-446a-bf1a-6e37b50b31cb")
+	)
+	(gr_rect
+		(start 311 161)
+		(end 378.5 201.75)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "f8f0cacb-d49b-45d8-85d0-47f2bc1c4be3")
+	)
+	(gr_rect
+		(start 320.54 99.074601)
+		(end 373.54 146.574601)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "f9933907-8677-41c2-8cbf-b09f4fa0c12f")
+	)
+	(gr_rect
+		(start 322.08 36.42)
+		(end 380.58 90.92)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "b75adbc9-95ac-43f4-ab34-bc00c39b770e")
+	)
+	(gr_rect
+		(start 322.375 220)
+		(end 362.625 236.75)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "f62a0bfd-3f88-4ee5-a55a-4c52948a7b99")
+	)
+	(gr_rect
+		(start 358.5 252)
+		(end 413 278.5)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "9bb1f6c7-5e12-4116-9530-f23924494c7e")
+	)
+	(gr_rect
+		(start 403 38.25)
+		(end 489 115.75)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "21ed8896-ab51-4a81-8319-e89ddd4ca0fa")
+	)
+	(gr_rect
+		(start 432.75 251)
+		(end 454 264)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "7d42cdcf-05c8-41b2-9e2a-b3e65b8888e2")
+	)
+	(gr_rect
+		(start 448.58 135.67)
+		(end 475.58 153.92)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "ef327a60-c0dd-4920-8bcb-2207c20185fc")
+	)
+	(gr_rect
+		(start 495.58 90.92)
+		(end 560.58 143.42)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "423c3cc7-c58e-444d-abd6-ab4bd3d848d7")
+	)
+	(gr_rect
+		(start 495.58 154.67)
+		(end 522.58 180.92)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "29e98014-95ab-4348-af76-b37603b66074")
+	)
+	(gr_rect
+		(start 497.08 35.92)
+		(end 562.08 78.42)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Cu")
+		(uuid "aec89d4f-2c22-4d82-91a3-4bc55a6b2877")
+	)
+	(gr_rect
+		(start 27.65 173.1625)
+		(end 83.25 230.6625)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -85680,8 +85867,437 @@
 		(layer "F.SilkS")
 		(uuid "88cf9ddd-0fce-4f88-8fae-17289217024b")
 	)
+	(gr_text "MCU sheet stuffs dat have fun"
+		(at 52.5 40 0)
+		(layer "F.Cu")
+		(uuid "c7f6a13c-2fd2-4b41-a572-f20b415bd7d3")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ready :)"
+		(at 193.5 291.5 0)
+		(layer "F.Cu")
+		(uuid "8a70ff4e-06b2-44a0-9095-065fc508deb3")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nrshunt is that a 0 ohm? idk if so i can add it\nand get to work but someone who sees this lmk love ya\nnothing else to add"
+		(at 196 43.5 0)
+		(layer "F.Cu")
+		(uuid "ed927973-9f78-4af3-8c56-eb90439ea59f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\none more 1kR, and PT connectors"
+		(at 204.8598 213.9877 0)
+		(layer "F.Cu")
+		(uuid "204c6ed0-4a6f-450c-aa98-f03288d5628f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nQ: 6 NPN BJT\nR: 670, 670, 670, 670, 670, 670"
+		(at 204.8643 151.6386 0)
+		(layer "F.Cu")
+		(uuid "0549cba6-f8ac-437c-9db4-019c5d280fc0")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "6 Relay - Driven Solenoids"
+		(at 210 141.5 0)
+		(layer "F.Cu")
+		(uuid "1d5f43b9-cd4e-4056-83fb-2bb13a0c64bb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "NEO-M9N GPS"
+		(at 213 282.5 0)
+		(layer "F.Cu")
+		(uuid "db1849a2-4977-4a64-868d-e3ac31c0b441")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Linear Actuators"
+		(at 214.5 29.5 0)
+		(layer "F.Cu")
+		(uuid "587cf208-9184-4486-a0b6-23b7bdbe218b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ready :)"
+		(at 299.9528 253.487 0)
+		(layer "F.Cu")
+		(uuid "d65d355d-3800-4e1f-8b88-03d9524bb80c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "3x LSM6DSOX 6-DOF IMU"
+		(at 303.9528 248.487 0)
+		(layer "F.Cu")
+		(uuid "1d1dc033-8003-480a-9143-ef41ab2b13af")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "not missing anything but still gotta make sure the \nina260 works with our power input and wont just fry"
+		(at 316.3027 166.5 0)
+		(layer "F.Cu")
+		(uuid "7acea3de-d7d0-4a5b-95bb-c0961765a4ef")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Temperature and Power Monitors (organize later)\n"
+		(at 319.5 158.5 0)
+		(layer "F.Cu")
+		(uuid "3c706f00-64c8-44db-89cd-3e55b8637c3c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nU36 LT43D3IDE-2-PBF\nR: 1k, 10, 19k, 1k, 374k, 90.9k, 6.8m\nC: 680u Polarized"
+		(at 324.54 109.074601 0)
+		(layer "F.Cu")
+		(uuid "d39f7eb8-4dd4-443f-8fe4-552c2e35400d")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nU23 LT43D3IDE-2-PBF\nR: 1k, 10, 19k, 1k, 374k, 90.9k, 6.8m\nC: 680u Polarized"
+		(at 327.08 46.92 0)
+		(layer "F.Cu")
+		(uuid "2e2339f5-6339-43b1-bf98-5388cc44c14f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nRAD1 FM24-NP100\nRAD2 FM24-NP100"
+		(at 328.625 227.75 0)
+		(layer "F.Cu")
+		(uuid "e2c08026-1420-447d-bcca-d40b06a8a28b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Power Supply Surge Protection"
+		(at 331.58 96.92 0)
+		(layer "F.Cu")
+		(uuid "d7af245b-92be-4ffa-bd92-97f746c273ff")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Radar"
+		(at 334.625 217.75 0)
+		(layer "F.Cu")
+		(uuid "28b59e61-fd28-4cbb-bb54-9d8a4418b976")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Battery Surge Protection"
+		(at 338.58 34.42 0)
+		(layer "F.Cu")
+		(uuid "a03c7041-9844-4319-bc28-5ac69c09b5d5")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ready i think but some note says\nreplace 0.1uF with electrolytic\nwas that already done??? \nif so then we good"
+		(at 361 262 0)
+		(layer "F.Cu")
+		(uuid "c582fe09-d504-47c3-8534-ebfd51d2edf4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "3x LIS3MDLTR-3DOF Magnometer"
+		(at 370.5 250 0)
+		(layer "F.Cu")
+		(uuid "68b7f259-36ab-404b-ad1f-769d6f2774d8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nU33 LTC4418IUF-TRPBF\nU34 BAT46WJ_115"
+		(at 412 46.25 0)
+		(layer "F.Cu")
+		(uuid "029a1697-5a4c-4430-ab9e-274c921852e0")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Switching Circuit"
+		(at 437.08 35.42 0)
+		(layer "F.Cu")
+		(uuid "cad78228-20d8-4eba-8b92-5dfcf1e5af1a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "BMP581"
+		(at 440 249 0)
+		(layer "F.Cu")
+		(uuid "44cc3108-104c-469a-b5ff-de495d12ec3b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ready :)"
+		(at 445 253.5 0)
+		(layer "F.Cu")
+		(uuid "8be1e114-f2aa-4f10-a7ff-0d18cd7b0add")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nU22 TLV75533PDBVR"
+		(at 451.08 143.42 0)
+		(layer "F.Cu")
+		(uuid "aa3a0f38-18bc-4132-9585-88cdd7d85ac0")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "LDO"
+		(at 461.08 133.42 0)
+		(layer "F.Cu")
+		(uuid "7ecfaa3f-329e-4743-93de-5538feaa8fd8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Priority Power Multiplexer"
+		(at 495.08 151.42 0)
+		(layer "F.Cu")
+		(uuid "f8e3bae0-1420-47ec-bb64-9e10b12cfd65")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nU21 PTPS2116DRLR\nR: 33k"
+		(at 497.08 163.285498 0)
+		(layer "F.Cu")
+		(uuid "10d3fe2d-556c-4821-8414-b53d9ce82614")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nU14 TPS56A37RPAR\nR: 169k, 36.1k, 100k, 0, 0, 49.9, 45.3k, 52.3k\nL: 2.2u"
+		(at 500.58 101.42 0)
+		(layer "F.Cu")
+		(uuid "feb5dd09-7724-479a-ad28-b3d8aa442b91")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "ADD:\nU7 TPS56A37RPAR\nR: 169k, 36.1k, 100k, 0, 0, 49.9, 73.2k, 52.3k\nL: 3.3u"
+		(at 502.08 47.42 0)
+		(layer "F.Cu")
+		(uuid "77c0c1af-8ea1-49a5-a784-d8f971219a35")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "5V Buck Converter"
+		(at 518.58 33.42 0)
+		(layer "F.Cu")
+		(uuid "132bb8cf-cb0f-47ad-a298-766248beaf8f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "3.3V Buck Converter"
+		(at 520.08 87.92 0)
+		(layer "F.Cu")
+		(uuid "7de60c51-b4c0-4048-bc10-cebb8146726b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RFD MODEM needs to be added. doesnt exist yet\n"
+		(at 297 313.5 0)
+		(layer "F.Cu")
+		(uuid "641723ea-8b6d-44ab-9b58-2473490bc591")
+		(effects
+			(font
+				(size 5 5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "MCU"
-		(at 99.54 116.95 0)
+		(at 45.59 182.2625 0)
 		(layer "F.SilkS")
 		(uuid "0869b125-92db-4e39-8acb-cc5d03277ea5")
 		(effects
@@ -85694,328 +86310,328 @@
 		)
 	)
 	(segment
-		(start 97.9875 133.55)
-		(end 98.0375 133.6)
+		(start 44.0375 198.8625)
+		(end 44.0875 198.9125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "0b2817a3-e916-4a16-b8fc-e99475aa9e0e")
 	)
 	(segment
-		(start 100.95 145.0125)
-		(end 100.95 146.7)
+		(start 47 210.325)
+		(end 47 212.0125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "12778aae-8b0d-4290-8cda-df0fe4b6247a")
 	)
 	(segment
-		(start 117.45 145.0125)
-		(end 118.2418 145.0125)
+		(start 63.5 210.325)
+		(end 64.2918 210.325)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "13ceac2a-6486-4519-907f-f9210233c38e")
 	)
 	(segment
-		(start 96.3707 140.1)
-		(end 96.3207 140.05)
+		(start 42.4207 205.4125)
+		(end 42.3707 205.3625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "1776a105-76ff-4e93-abfa-07cf08561eaa")
 	)
 	(segment
-		(start 119.3625 132.1)
-		(end 120.8707 132.1)
+		(start 65.4125 197.4125)
+		(end 66.9207 197.4125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "19f7a688-2130-4642-b13f-b75dbece6980")
 	)
 	(segment
-		(start 98.0375 140.1)
-		(end 96.3707 140.1)
+		(start 44.0875 205.4125)
+		(end 42.4207 205.4125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "1f16cc74-1d61-4714-a8c8-ff282461bae1")
 	)
 	(segment
-		(start 120.8707 132.1)
-		(end 121 132.2293)
+		(start 66.9207 197.4125)
+		(end 67.05 197.5418)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "21b6c14d-faea-4faa-b819-0cf8ca4aafa5")
 	)
 	(segment
-		(start 119.3625 137.6)
-		(end 120.8293 137.6)
+		(start 65.4125 202.9125)
+		(end 66.8793 202.9125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "2ef5c76d-b0a9-468a-aabb-132a6a0b08af")
 	)
 	(segment
-		(start 98.0375 128.1)
-		(end 96.2247 128.1)
+		(start 44.0875 193.4125)
+		(end 42.2747 193.4125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "45b7c2f0-d191-402d-b60c-112978094248")
 	)
 	(segment
-		(start 107.45 146.6793)
-		(end 107.4 146.7293)
+		(start 53.5 211.9918)
+		(end 53.45 212.0418)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "4d8a7ef4-b4c5-4f3e-afc6-40d2aca15b0e")
 	)
 	(segment
-		(start 111.45 123.6875)
-		(end 111.45 122.0207)
+		(start 57.5 189)
+		(end 57.5 187.3332)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "579b3795-1af2-4ccd-8471-52a4681bd442")
 	)
 	(segment
-		(start 96.2247 128.1)
-		(end 96.1747 128.15)
+		(start 42.2747 193.4125)
+		(end 42.2247 193.4625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "6e928842-03bc-4eac-a6d6-3bba410e9906")
 	)
 	(segment
-		(start 96.3207 133.55)
-		(end 97.9875 133.55)
+		(start 42.3707 198.8625)
+		(end 44.0375 198.8625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "8bac1d02-88f5-4294-a909-54eba94137ac")
 	)
 	(segment
-		(start 106.45 123.6875)
-		(end 106.45 122.0207)
+		(start 52.5 189)
+		(end 52.5 187.3332)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "907c9166-e242-421c-a571-a2371429cbf1")
 	)
 	(segment
-		(start 99.95 123.6875)
-		(end 99.95 122.3)
+		(start 46 189)
+		(end 46 187.6125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "9d895be4-5d30-4067-bb41-bd67284b1eeb")
 	)
 	(segment
-		(start 120.8293 137.6)
-		(end 121.0793 137.85)
+		(start 66.8793 202.9125)
+		(end 67.1293 203.1625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "a1c30d97-9451-45e3-a4c2-8c4808026cd7")
 	)
 	(segment
-		(start 121 132.2293)
-		(end 122.3 132.2293)
+		(start 67.05 197.5418)
+		(end 68.35 197.5418)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "a78577e4-ab28-4fe5-8895-e240a11d8e14")
 	)
 	(segment
-		(start 111.45 122.0207)
-		(end 111.5 121.9707)
+		(start 57.5 187.3332)
+		(end 57.55 187.2832)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "a8148ffc-673e-40df-9005-b9ef7895a3c1")
 	)
 	(segment
-		(start 119.3625 125.6)
-		(end 119.3625 124.6875)
+		(start 65.4125 190.9125)
+		(end 65.4125 190)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "b1d8ebdc-bffa-4a1f-aa15-9c2c5f325965")
 	)
 	(segment
-		(start 112.45 145.0125)
-		(end 112.45 146.7)
+		(start 58.5 210.325)
+		(end 58.5 212.0125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "b30f25ac-e36a-4d43-9a38-1eae85e289f7")
 	)
 	(segment
-		(start 106.45 122.0207)
-		(end 106.5 121.9707)
+		(start 52.5 187.3332)
+		(end 52.55 187.2832)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "c6d6fe30-e900-4715-b9ec-e12b56f360ea")
 	)
 	(segment
-		(start 119.3625 124.6875)
-		(end 119.6 124.45)
+		(start 65.4125 190)
+		(end 65.65 189.7625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "d8429fd5-45a4-4c2e-9499-1df82f034ff4")
 	)
 	(segment
-		(start 112.45 146.7)
-		(end 112.4 146.75)
+		(start 58.5 212.0125)
+		(end 58.45 212.0625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "db0dd328-b7e1-44f2-8066-9bf0b2454805")
 	)
 	(segment
-		(start 118.2418 145.0125)
-		(end 118.5793 145.35)
+		(start 64.2918 210.325)
+		(end 64.6293 210.6625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "dc2eb6f1-5d9a-494c-a42a-890f092c9d10")
 	)
 	(segment
-		(start 99.95 122.3)
-		(end 99.7 122.05)
+		(start 46 187.6125)
+		(end 45.75 187.3625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "ec3f47ce-8853-45f8-a88a-4abc7700f35f")
 	)
 	(segment
-		(start 107.45 145.0125)
-		(end 107.45 146.6793)
+		(start 53.5 210.325)
+		(end 53.5 211.9918)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "f9670e07-0718-4574-8c87-84bb6306672b")
 	)
 	(segment
-		(start 100.95 146.7)
-		(end 100.9 146.75)
+		(start 47 212.0125)
+		(end 46.95 212.0625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "VCC_MCU")
 		(uuid "fcda525a-66de-4cd4-9896-b0c3a64d0d0f")
 	)
 	(segment
-		(start 98.0375 141.1)
-		(end 98.0375 141.6)
+		(start 44.0875 206.4125)
+		(end 44.0875 206.9125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU/VDDA_MCU")
 		(uuid "4ac819f4-a270-4ec3-8fca-f0d6d901a54d")
 	)
 	(segment
-		(start 95.054 141.4753)
-		(end 95.1 141.4293)
+		(start 41.104 206.7878)
+		(end 41.15 206.7418)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU/VDDA_MCU")
 		(uuid "797bf944-9792-4c6e-a9d6-551bc2faeda0")
 	)
 	(segment
-		(start 93.7 141.4753)
-		(end 95.054 141.4753)
+		(start 39.75 206.7878)
+		(end 41.104 206.7878)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU/VDDA_MCU")
 		(uuid "7d359f52-6402-4dd5-a0c8-e985ef934f0a")
 	)
 	(segment
-		(start 96.4 141.4293)
-		(end 95.1 141.4293)
+		(start 42.45 206.7418)
+		(end 41.15 206.7418)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU/VDDA_MCU")
 		(uuid "b1597f78-87fa-416f-9df0-29816a691299")
 	)
 	(segment
-		(start 92.1 141.4753)
-		(end 93.7 141.4753)
+		(start 38.15 206.7878)
+		(end 39.75 206.7878)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU/VDDA_MCU")
 		(uuid "b5124a3e-8e63-47eb-a318-2de6f3823033")
 	)
 	(segment
-		(start 98.0375 141.1)
-		(end 96.7293 141.1)
+		(start 44.0875 206.4125)
+		(end 42.7793 206.4125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU/VDDA_MCU")
 		(uuid "b7d8b3f8-e27e-49cb-8ff2-ed678aebd090")
 	)
 	(segment
-		(start 96.7293 141.1)
-		(end 96.4 141.4293)
+		(start 42.7793 206.4125)
+		(end 42.45 206.7418)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/MCU/VDDA_MCU")
 		(uuid "c796d489-5cd7-41c2-a5ee-87d0c3f7ba8f")
 	)
 	(segment
-		(start 122.15 127.1)
-		(end 119.3625 127.1)
+		(start 68.2 192.4125)
+		(end 65.4125 192.4125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SWDIO")
 		(uuid "1f7e5f0f-c3e2-49fb-be41-5c7f8f431622")
 	)
 	(segment
-		(start 123.9 121.78)
-		(end 123.9 125.35)
+		(start 69.95 187.0925)
+		(end 69.95 190.6625)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SWDIO")
 		(uuid "4126588b-1937-467c-a4b6-d43afae2147f")
 	)
 	(segment
-		(start 125.43 120.25)
-		(end 123.9 121.78)
+		(start 71.48 185.5625)
+		(end 69.95 187.0925)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SWDIO")
 		(uuid "7bf60e8d-c206-4eb9-850e-b93bf3e9f09a")
 	)
 	(segment
-		(start 123.9 125.35)
-		(end 122.15 127.1)
+		(start 69.95 190.6625)
+		(end 68.2 192.4125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SWDIO")
 		(uuid "a8121676-87c7-4ea1-9896-eb78eb623bfc")
 	)
 	(segment
-		(start 125.43 118.98)
-		(end 120.67 118.98)
+		(start 71.48 184.2925)
+		(end 66.72 184.2925)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SWCLK")
 		(uuid "787ffe8b-d3aa-456f-96c6-f1c8d0ac19ff")
 	)
 	(segment
-		(start 117.45 122.2)
-		(end 117.45 123.6875)
+		(start 63.5 187.5125)
+		(end 63.5 189)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SWCLK")
 		(uuid "85f01322-d069-42f9-ba5c-cfdeaf4fed5d")
 	)
 	(segment
-		(start 120.67 118.98)
-		(end 117.45 122.2)
+		(start 66.72 184.2925)
+		(end 63.5 187.5125)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "SWCLK")
