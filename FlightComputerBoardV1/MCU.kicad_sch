@@ -9858,6 +9858,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 34.29) (xy 245.11 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41762b32-61e7-44fc-aafc-fea8fe451ebe")
+	)
+	(wire
+		(pts
 			(xy 189.23 213.36) (xy 186.69 213.36)
 		)
 		(stroke
@@ -10838,16 +10848,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 41.91) (xy 245.11 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "917596cb-cd76-4364-94ea-fbe31c5e5a11")
-	)
-	(wire
-		(pts
 			(xy 372.11 63.5) (xy 377.19 63.5)
 		)
 		(stroke
@@ -11158,7 +11158,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 78.74) (xy 177.8 78.74)
+			(xy 154.94 78.74) (xy 189.23 78.74)
 		)
 		(stroke
 			(width 0)
@@ -11845,16 +11845,6 @@
 			(type default)
 		)
 		(uuid "f4a4d500-f3a3-42c0-b67a-8849839a51c7")
-	)
-	(wire
-		(pts
-			(xy 185.42 78.74) (xy 189.23 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f596fe01-bc20-4a3f-9ec2-51d453fa54cb")
 	)
 	(wire
 		(pts
@@ -16659,7 +16649,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:XTAL_NX3215SA_NDK"
 			(at 367.03 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -19108,7 +19098,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "C3E-25.000-12-3030-X-R:XTAL_C3E-25.000-12-3030-X-R"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:XTAL_C3E-25.000-12-3030-X-R"
 			(at 350.52 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -21038,85 +21028,6 @@
 			(project "FlightComputerBoardV1"
 				(path "/7795ce7a-d456-4fa5-b86a-75a229c2d679/14d956f7-716b-42d5-9fa4-04d96cf00fea"
 					(reference "#PWR0220")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 181.61 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "84279878-5e63-4b0f-8191-3be4b45f4022")
-		(property "Reference" "R99"
-			(at 176.53 77.724 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 185.166 77.724 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
-			(at 181.864 77.724 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a7c448b-101b-4b14-846a-5714d0bfcbbb")
-		)
-		(pin "2"
-			(uuid "41cb6e45-4f9f-4661-840c-19a831398831")
-		)
-		(instances
-			(project "FlightComputerBoardV1"
-				(path "/7795ce7a-d456-4fa5-b86a-75a229c2d679/14d956f7-716b-42d5-9fa4-04d96cf00fea"
-					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -23518,7 +23429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 64.77 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -24351,85 +24262,6 @@
 			(project "FlightComputerBoardV1"
 				(path "/7795ce7a-d456-4fa5-b86a-75a229c2d679/14d956f7-716b-42d5-9fa4-04d96cf00fea"
 					(reference "#PWR0137")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 245.11 38.1 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9c9d77a-444f-4b77-ba26-133b0074266a")
-		(property "Reference" "R82"
-			(at 242.316 37.846 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 247.65 38.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
-			(at 244.094 37.846 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 245.11 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 245.11 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45ac08c7-1ecc-4416-aa50-94daa383c7eb")
-		)
-		(pin "2"
-			(uuid "a45ff773-aced-49ab-8f13-7418537e42d3")
-		)
-		(instances
-			(project "FlightComputerBoardV1"
-				(path "/7795ce7a-d456-4fa5-b86a-75a229c2d679/14d956f7-716b-42d5-9fa4-04d96cf00fea"
-					(reference "R82")
 					(unit 1)
 				)
 			)
