@@ -35000,7 +35000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:D2PAK_SOT404_NEX"
 			(at 160.02 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -35794,7 +35794,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bucky:RPA0010A-MFG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RPA0010A-MFG"
 			(at 105.41 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -36847,7 +36847,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:DRL0008A-MFG"
 			(at 320.04 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -41122,7 +41122,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bucky:RPA0010A-MFG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RPA0010A-MFG"
 			(at 105.41 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -41594,7 +41594,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:D2PAK_SOT404_NEX"
 			(at 139.7 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -42553,7 +42553,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:UF_20_ADI"
 			(at 109.22 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -44915,7 +44915,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:DFN-12_DE_LIT"
 			(at 77.47 405.13 0)
 			(hide yes)
 			(show_name no)
@@ -54476,7 +54476,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:DBV0005A_N"
 			(at 321.31 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -54963,7 +54963,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:DFN-12_DE_LIT"
 			(at 81.28 514.35 0)
 			(hide yes)
 			(show_name no)
