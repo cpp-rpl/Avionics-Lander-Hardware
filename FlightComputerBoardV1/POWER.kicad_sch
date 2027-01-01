@@ -35476,7 +35476,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "resisty49:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_YAG"
 			(at 175.514 126.746 90)
 			(hide yes)
 			(show_name no)
@@ -36219,7 +36219,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty361:RESC1608X55N"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_PAN"
 			(at 89.916 142.494 90)
 			(hide yes)
 			(show_name no)
@@ -38229,7 +38229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "resisty0:RC0603N_VIS"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_VIS"
 			(at 148.844 119.634 90)
 			(hide yes)
 			(show_name no)
@@ -38782,7 +38782,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty361:RESC1608X55N"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_PAN"
 			(at 89.916 81.534 90)
 			(hide yes)
 			(show_name no)
@@ -39099,7 +39099,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "resisty49:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_YAG"
 			(at 175.514 65.786 90)
 			(hide yes)
 			(show_name no)
@@ -40139,7 +40139,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW_0603"
 			(at 302.006 62.484 90)
 			(hide yes)
 			(show_name no)
@@ -42314,7 +42314,7 @@
 				)
 			)
 		)
-		(property "Footprint" "inducty1:IND_1050-WE-HCI_WRE"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:IND_F1F1-0603-2R2M"
 			(at 168.91 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -42693,7 +42693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty169:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:STA_RMCF0603_STP"
 			(at 89.916 65.024 90)
 			(hide yes)
 			(show_name no)
@@ -42773,7 +42773,7 @@
 				)
 			)
 		)
-		(property "Footprint" "inducty1:IND_1050-WE-HCI_WRE"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:IND_F1C2-060603W-3R3M"
 			(at 168.91 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -43175,7 +43175,7 @@
 				)
 			)
 		)
-		(property "Footprint" "resisty100:RES_CRCW_0603_VIS"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:STA_100RMCF0603_STP"
 			(at 151.384 71.374 90)
 			(hide yes)
 			(show_name no)
@@ -43575,7 +43575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty523:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N523_PAN"
 			(at 106.426 152.654 90)
 			(hide yes)
 			(show_name no)
@@ -44437,7 +44437,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty732:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N453_YAG"
 			(at 177.546 139.954 90)
 			(hide yes)
 			(show_name no)
@@ -47328,7 +47328,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty10:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0805N_YAG"
 			(at 166.116 151.384 90)
 			(hide yes)
 			(show_name no)
@@ -47687,7 +47687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "resisty0(2):RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_VIS"
 			(at 171.196 134.366 90)
 			(hide yes)
 			(show_name no)
@@ -48028,7 +48028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty523:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N523_PAN"
 			(at 106.426 91.694 90)
 			(hide yes)
 			(show_name no)
@@ -49565,7 +49565,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty732:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N732_YAG"
 			(at 177.546 78.994 90)
 			(hide yes)
 			(show_name no)
@@ -50206,7 +50206,7 @@
 				)
 			)
 		)
-		(property "Footprint" "resisty0(2):RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_VIS"
 			(at 171.196 73.406 90)
 			(hide yes)
 			(show_name no)
@@ -53916,7 +53916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "resisty169:RC0603N_YAG"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:STA_RMCF0603_STP"
 			(at 89.916 125.984 90)
 			(hide yes)
 			(show_name no)
@@ -54236,7 +54236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "resisty0:RC0603N_VIS"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N_VIS"
 			(at 148.844 58.674 90)
 			(hide yes)
 			(show_name no)
@@ -55685,7 +55685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "resisty100:RES_CRCW_0603_VIS"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:STA_100RMCF0603_STP"
 			(at 151.384 132.334 90)
 			(hide yes)
 			(show_name no)
