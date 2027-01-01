@@ -34658,7 +34658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:CAP_FT_G_PAN"
 			(at 139.3952 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -36059,7 +36059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW_0603100K_VIS"
 			(at 170.434 260.604 90)
 			(hide yes)
 			(show_name no)
@@ -37391,7 +37391,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_RMCF0603187M_STP"
 			(at 80.264 279.146 90)
 			(hide yes)
 			(show_name no)
@@ -37889,7 +37889,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RESC1608X55N681K"
 			(at 98.044 274.066 90)
 			(hide yes)
 			(show_name no)
@@ -38700,7 +38700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW1K_0603"
 			(at 131.826 400.304 90)
 			(hide yes)
 			(show_name no)
@@ -40882,7 +40882,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "FlightComputerBoardV1_Footprints:G-155_MUR"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:WCAP-ASLI_6.3X5.5_DXL47u_"
 			(at 53.0352 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -41845,7 +41845,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N133_YAG"
 			(at 146.304 239.776 90)
 			(hide yes)
 			(show_name no)
@@ -45567,7 +45567,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RESC1608X55N681K"
 			(at 80.264 299.466 90)
 			(hide yes)
 			(show_name no)
@@ -45887,7 +45887,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:STA_RMCF0603348K_STP"
 			(at 80.264 289.306 90)
 			(hide yes)
 			(show_name no)
@@ -46450,7 +46450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RESC1608X55N"
 			(at 91.186 414.274 90)
 			(hide yes)
 			(show_name no)
@@ -47161,7 +47161,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "FlightComputerBoardV1_Footprints:G-155_MUR"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:WCAP-ASLI_6.3X5.5_DXL47u_"
 			(at 53.0352 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -47769,7 +47769,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N191_YAG"
 			(at 131.826 387.604 90)
 			(hide yes)
 			(show_name no)
@@ -48679,7 +48679,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N133_YAG"
 			(at 125.984 211.836 90)
 			(hide yes)
 			(show_name no)
@@ -49319,7 +49319,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_RMCF0603187M_STP"
 			(at 98.044 253.746 90)
 			(hide yes)
 			(show_name no)
@@ -49401,7 +49401,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N191_YAG"
 			(at 135.636 496.824 90)
 			(hide yes)
 			(show_name no)
@@ -49970,7 +49970,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW1K_0603"
 			(at 74.676 494.284 90)
 			(hide yes)
 			(show_name no)
@@ -50527,7 +50527,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RESC1608X55N"
 			(at 94.996 523.494 90)
 			(hide yes)
 			(show_name no)
@@ -51251,7 +51251,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RESC6331X88N"
 			(at 122.174 463.804 90)
 			(hide yes)
 			(show_name no)
@@ -51649,7 +51649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW1K_0603"
 			(at 70.866 385.064 90)
 			(hide yes)
 			(show_name no)
@@ -51974,7 +51974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW10_0603"
 			(at 107.696 369.824 90)
 			(hide yes)
 			(show_name no)
@@ -52137,7 +52137,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N374_VIS"
 			(at 94.996 512.064 90)
 			(hide yes)
 			(show_name no)
@@ -52379,7 +52379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:CAP_FT_G_PAN"
 			(at 143.2052 474.98 0)
 			(hide yes)
 			(show_name no)
@@ -53113,7 +53113,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:STA_RMCF0603348K_STP"
 			(at 98.044 263.906 90)
 			(hide yes)
 			(show_name no)
@@ -53514,7 +53514,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "FlightComputerBoardV1_Footprints:CAP_CL10_SAM"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:EXV-9B_KEM10UF"
 			(at 199.0852 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -54884,7 +54884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW10_0603"
 			(at 111.506 479.044 90)
 			(hide yes)
 			(show_name no)
@@ -55524,7 +55524,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RESC6331X88N"
 			(at 118.364 354.584 90)
 			(hide yes)
 			(show_name no)
@@ -55925,7 +55925,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N374_VIS"
 			(at 91.186 402.844 90)
 			(hide yes)
 			(show_name no)
@@ -56251,7 +56251,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RES_CRCW1K_0603"
 			(at 135.636 509.524 90)
 			(hide yes)
 			(show_name no)
@@ -56730,7 +56730,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Array_SIP4"
+		(property "Footprint" "FlightComputerBoardV1_Footprints:RC0603N158K_YAG"
 			(at 140.716 302.514 90)
 			(hide yes)
 			(show_name no)
